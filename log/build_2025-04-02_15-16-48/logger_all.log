@@ -1,0 +1,125 @@
+[5.649s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['/usr/bin/colcon', 'build', '--symlink-install'][0m
+[5.649s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(allow_overriding=[], ament_cmake_args=None, base_paths=['.'], build_base='build', catkin_cmake_args=None, catkin_skip_building_tests=False, cmake_args=None, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, cmake_target=None, cmake_target_skip_unavailable=False, continue_on_error=False, event_handlers=None, executor='parallel', ignore_user_meta=False, install_base='install', log_base=None, log_level=None, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffb1d92160>>, merge_install=False, metas=['./colcon.meta'], packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_end=None, packages_ignore=None, packages_ignore_regex=None, packages_select=None, packages_select_build_failed=False, packages_select_by_dep=None, packages_select_regex=None, packages_select_test_failures=False, packages_skip=None, packages_skip_build_finished=False, packages_skip_by_dep=None, packages_skip_regex=None, packages_skip_test_passed=False, packages_skip_up_to=None, packages_start=None, packages_up_to=None, packages_up_to_regex=None, parallel_workers=6, paths=None, symlink_install=True, test_result_base=None, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffb1d92160>, verb_name='build', verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffffb1bbb190>)[0m
+[5.845s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[5.845s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[5.846s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[5.846s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[5.846s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[5.846s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[5.846s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO'
+[5.846s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[5.847s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[5.847s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[5.847s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[5.847s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[5.847s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[5.847s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[5.847s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[5.847s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[5.885s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage '.' with type 'ros.ament_cmake' and name 'fast_lio'[0m
+[5.885s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[5.886s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[5.886s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[5.886s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[5.886s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[6.051s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) check parameters
+[6.051s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) discover
+[6.109s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 1 installed packages in /home/unitree/code/wsy/git/ws_livox/install[0m
+[6.134s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 1 installed packages in /home/unitree/code/wsy/git/ws_fastlio/install[0m
+[6.161s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 8 installed packages in /home/unitree/unitree_ros2/cyclonedds_ws/install[0m
+[6.187s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 2 installed packages in /home/unitree/cyclonedds_ws/install[0m
+[6.218s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 299 installed packages in /opt/ros/foxy[0m
+[6.221s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) using defaults
+[6.438s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'fast_lio' build argument 'cmake_args' from command line to 'None'
+[6.438s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'fast_lio' build argument 'cmake_target' from command line to 'None'
+[6.438s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'fast_lio' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[6.438s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'fast_lio' build argument 'cmake_clean_cache' from command line to 'False'
+[6.438s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'fast_lio' build argument 'cmake_clean_first' from command line to 'False'
+[6.438s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'fast_lio' build argument 'cmake_force_configure' from command line to 'False'
+[6.438s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'fast_lio' build argument 'ament_cmake_args' from command line to 'None'
+[6.438s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'fast_lio' build argument 'catkin_cmake_args' from command line to 'None'
+[6.438s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'fast_lio' build argument 'catkin_skip_building_tests' from command line to 'False'
+[6.439s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'fast_lio' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio', 'merge_install': False, 'path': '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO', 'symlink_install': True, 'test_result_base': None}[0m
+[6.466s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[6.496s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[6.497s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO' with build type 'ament_cmake'
+[6.497s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO'
+[6.534s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[6.534s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.535s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[6.758s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio[0m
+[15.963s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio[0m
+[15.970s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio -- -j6 -l6[0m
+[151.614s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio -- -j6 -l6[0m
+[151.794s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio[0m
+[153.579s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(fast_lio)
+[153.581s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio[0m
+[153.639s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio' for CMake module files
+[153.640s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio' for CMake config files
+[153.642s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('fast_lio', 'cmake_prefix_path')
+[153.670s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/cmake_prefix_path.ps1'
+[153.672s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/cmake_prefix_path.dsv'
+[153.673s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/cmake_prefix_path.sh'
+[153.675s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib'
+[153.676s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('fast_lio', 'ld_library_path_lib')
+[153.704s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/ld_library_path_lib.ps1'
+[153.705s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/ld_library_path_lib.dsv'
+[153.705s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/ld_library_path_lib.sh'
+[153.706s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/bin'
+[153.706s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/pkgconfig/fast_lio.pc'
+[153.707s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/python3.8/site-packages'
+[153.707s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('fast_lio', 'pythonpath')
+[153.735s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/pythonpath.ps1'
+[153.736s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/pythonpath.dsv'
+[153.737s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/pythonpath.sh'
+[153.738s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/bin'
+[153.765s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/package.ps1'
+[153.768s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/package.dsv'
+[153.769s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/package.sh'
+[153.771s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/package.bash'
+[153.773s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/package.zsh'
+[153.774s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/colcon-core/packages/fast_lio)
+[153.950s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(fast_lio)
+[153.978s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio' for CMake module files
+[153.980s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio' for CMake config files
+[153.982s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('fast_lio', 'cmake_prefix_path')
+[154.009s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/cmake_prefix_path.ps1'
+[154.011s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/cmake_prefix_path.dsv'
+[154.012s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/cmake_prefix_path.sh'
+[154.013s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib'
+[154.013s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('fast_lio', 'ld_library_path_lib')
+[154.042s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/ld_library_path_lib.ps1'
+[154.043s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/ld_library_path_lib.dsv'
+[154.044s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/ld_library_path_lib.sh'
+[154.044s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/bin'
+[154.045s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/pkgconfig/fast_lio.pc'
+[154.045s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/python3.8/site-packages'
+[154.045s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('fast_lio', 'pythonpath')
+[154.073s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/pythonpath.ps1'
+[154.075s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/pythonpath.dsv'
+[154.075s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/hook/pythonpath.sh'
+[154.077s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/bin'
+[154.105s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/package.ps1'
+[154.106s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/package.dsv'
+[154.108s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/package.sh'
+[154.109s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/package.bash'
+[154.110s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/package.zsh'
+[154.111s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/colcon-core/packages/fast_lio)
+[154.111s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mclosing loop[0m
+[154.113s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mloop closed[0m
+[154.113s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '0'[0m
+[154.113s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[154.166s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[154.166s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[154.166s] [34mcolcon.colcon_notification.desktop_notification[0m [1;30mINFO[0m Sending desktop notification using 'notify2'
+[154.212s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[154.245s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/local_setup.ps1'
+[154.248s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/_local_setup_util_ps1.py'
+[154.252s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/setup.ps1'
+[154.287s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/local_setup.sh'
+[154.289s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/_local_setup_util_sh.py'
+[154.290s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/setup.sh'
+[154.321s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/local_setup.bash'
+[154.322s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/setup.bash'
+[154.354s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/local_setup.zsh'
+[154.356s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/setup.zsh'

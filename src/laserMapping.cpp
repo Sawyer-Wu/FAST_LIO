@@ -631,9 +631,17 @@ void publish_odometry(const rclcpp::Publisher<nav_msgs::msg::Odometry>::SharedPt
     odomAftMapped.child_frame_id = "body";
     odomAftMapped.header.stamp = get_ros_time(lidar_end_time);
     set_posestamp(odomAftMapped.pose);
-    pubOdomAftMapped->publish(odomAftMapped);
+    
+    odomAftMapped.twist.twist.linear.x = state_point.vel(0);
+    odomAftMapped.twist.twist.linear.y = state_point.vel(1);
+    odomAftMapped.twist.twist.linear.z = state_point.vel(2);
+    
+    odomAftMapped.twist.twist.angular.x = 0.0;
+    odomAftMapped.twist.twist.angular.y = 0.0;
+    odomAftMapped.twist.twist.angular.z = 0.0;
+    
     auto P = kf.get_P();
-    for (int i = 0; i < 6; i ++)
+    for (int i = 0; i < 6; i++)
     {
         int k = i < 3 ? i + 3 : i - 3;
         odomAftMapped.pose.covariance[i*6 + 0] = P(k, 3);
@@ -643,6 +651,14 @@ void publish_odometry(const rclcpp::Publisher<nav_msgs::msg::Odometry>::SharedPt
         odomAftMapped.pose.covariance[i*6 + 4] = P(k, 1);
         odomAftMapped.pose.covariance[i*6 + 5] = P(k, 2);
     }
+    
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            odomAftMapped.twist.covariance[i*6 + j] = P(i+6, j+6);
+        }
+    }
+    
+    pubOdomAftMapped->publish(odomAftMapped);
 
     geometry_msgs::msg::TransformStamped trans;
     trans.header.frame_id = "camera_init";
@@ -945,6 +961,10 @@ public:
         map_save_srv_ = this->create_service<std_srvs::srv::Trigger>("map_save", std::bind(&LaserMappingNode::map_save_callback, this, std::placeholders::_1, std::placeholders::_2));
 
         RCLCPP_INFO(this->get_logger(), "Node init finished.");
+
+        // pubImuOdom_ = this->create_publisher<nav_msgs::msg::Odometry>("/odom/imu", 200);
+        // p_imu->set_odom_publisher(pubImuOdom_);
+        // p_imu->set_frame_id("odom", "body");
     }
 
     ~LaserMappingNode()
@@ -955,6 +975,7 @@ public:
     }
 
 private:
+    rclcpp::Publisher<nav_msgs::msg::Odometry>::SharedPtr pubImuOdom_;
     void timer_callback()
     {
         if(sync_packages(Measures))
@@ -1112,7 +1133,7 @@ private:
         if (map_pub_en) publish_map(pubLaserCloudMap_);
     }
 
-    void map_save_callback(std_srvs::srv::Trigger::Request::ConstSharedPtr req, std_srvs::srv::Trigger::Response::SharedPtr res)
+    void map_save_callback(const std::shared_ptr<std_srvs::srv::Trigger::Request> req, std::shared_ptr<std_srvs::srv::Trigger::Response> res)
     {
         RCLCPP_INFO(this->get_logger(), "Saving map to %s...", map_file_path.c_str());
         if (pcd_save_en)

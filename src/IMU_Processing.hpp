@@ -48,6 +48,9 @@ class ImuProcess
   void set_acc_bias_cov(const V3D &b_a);
   Eigen::Matrix<double, 12, 12> Q;
   void Process(const MeasureGroup &meas,  esekfom::esekf<state_ikfom, 12, input_ikfom> &kf_state, PointCloudXYZI::Ptr pcl_un_);
+  
+  void set_odom_publisher(rclcpp::Publisher<nav_msgs::msg::Odometry>::SharedPtr pub);
+  void set_frame_id(const std::string &odom_frame, const std::string &body_frame);
 
   ofstream fout_imu;
   V3D cov_acc;
@@ -61,6 +64,8 @@ class ImuProcess
  private:
   void IMU_init(const MeasureGroup &meas, esekfom::esekf<state_ikfom, 12, input_ikfom> &kf_state, int &N);
   void UndistortPcl(const MeasureGroup &meas, esekfom::esekf<state_ikfom, 12, input_ikfom> &kf_state, PointCloudXYZI &pcl_in_out);
+  
+  void publish_odometry(const state_ikfom &imu_state, const double &timestamp);
 
   PointCloudXYZI::Ptr cur_pcl_un_;
   // sensor_msgs::ImuConstPtr last_imu_;
@@ -79,6 +84,10 @@ class ImuProcess
   int    init_iter_num = 1;
   bool   b_first_frame_ = true;
   bool   imu_need_init_ = true;
+  
+  rclcpp::Publisher<nav_msgs::msg::Odometry>::SharedPtr odom_publisher_;
+  std::string odom_frame_id_ = "odom";
+  std::string body_frame_id_ = "body";
 };
 
 ImuProcess::ImuProcess()
@@ -151,6 +160,44 @@ void ImuProcess::set_gyr_bias_cov(const V3D &b_g)
 void ImuProcess::set_acc_bias_cov(const V3D &b_a)
 {
   cov_bias_acc = b_a;
+}
+
+void ImuProcess::set_odom_publisher(rclcpp::Publisher<nav_msgs::msg::Odometry>::SharedPtr pub)
+{
+  odom_publisher_ = pub;
+}
+
+void ImuProcess::set_frame_id(const std::string &odom_frame, const std::string &body_frame)
+{
+  odom_frame_id_ = odom_frame;
+  body_frame_id_ = body_frame;
+}
+
+void ImuProcess::publish_odometry(const state_ikfom &imu_state, const double &timestamp)
+{
+  if (odom_publisher_ == nullptr) return;
+  
+  nav_msgs::msg::Odometry odom_msg;
+  odom_msg.header.stamp.sec = static_cast<int32_t>(timestamp);
+  odom_msg.header.stamp.nanosec = static_cast<uint32_t>((timestamp - static_cast<int32_t>(timestamp)) * 1e9);
+  odom_msg.header.frame_id = odom_frame_id_;
+  odom_msg.child_frame_id = body_frame_id_;
+  
+  odom_msg.pose.pose.position.x = imu_state.pos(0);
+  odom_msg.pose.pose.position.y = imu_state.pos(1);
+  odom_msg.pose.pose.position.z = imu_state.pos(2);
+  
+  Eigen::Quaterniond q(imu_state.rot.toRotationMatrix());
+  odom_msg.pose.pose.orientation.w = q.w();
+  odom_msg.pose.pose.orientation.x = q.x();
+  odom_msg.pose.pose.orientation.y = q.y();
+  odom_msg.pose.pose.orientation.z = q.z();
+  
+  odom_msg.twist.twist.linear.x = imu_state.vel(0);
+  odom_msg.twist.twist.linear.y = imu_state.vel(1);
+  odom_msg.twist.twist.linear.z = imu_state.vel(2);
+  
+  odom_publisher_->publish(odom_msg);
 }
 
 void ImuProcess::IMU_init(const MeasureGroup &meas, esekfom::esekf<state_ikfom, 12, input_ikfom> &kf_state, int &N)
@@ -279,6 +326,9 @@ void ImuProcess::UndistortPcl(const MeasureGroup &meas, esekfom::esekf<state_ikf
 
     /* save the poses at each IMU measurements */
     imu_state = kf_state.get_x();
+    
+    publish_odometry(imu_state, tail_stamp);
+    
     angvel_last = angvel_avr - imu_state.bg;
     acc_s_last  = imu_state.rot * (acc_avr - imu_state.ba);
     for(int i=0; i<3; i++)

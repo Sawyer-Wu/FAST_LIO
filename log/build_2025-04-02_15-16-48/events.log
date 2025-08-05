@@ -1,0 +1,2013 @@
+[0.000000] (-) TimerEvent: {}
+[0.000922] (fast_lio) JobQueued: {'identifier': 'fast_lio', 'dependencies': OrderedDict()}
+[0.001641] (fast_lio) JobStarted: {'identifier': 'fast_lio'}
+[0.120150] (-) TimerEvent: {}
+[0.221058] (-) TimerEvent: {}
+[0.259345] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'cmake'}
+[0.260024] (fast_lio) Command: {'cmd': ['/usr/bin/cmake', '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio'], 'cwd': '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '3198'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/code/wsy/git/ws_livox/install/livox_ros_driver2/lib:/home/unitree/code/wsy/git/ws_fastlio/install/fast_lio/lib:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_go/lib:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_api/lib:/home/unitree/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/unitree_ros2/cyclonedds_ws/install/camera_models/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CONDA_SHLVL', '0'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/launch'), ('DESKTOP_SESSION', 'ubuntu'), ('JETSON_L4T', '35.3.1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('JETSON_MODEL', 'NVIDIA Orin Nano Developer Kit'), ('MANAGERPID', '3010'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/code/wsy/git/ws_livox/install:/home/unitree/code/wsy/git/ws_fastlio/install:/home/unitree/unitree_ros2/cyclonedds_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JETSON_MODULE', 'NVIDIA Jetson Orin Nano (8GB ram)'), ('JETSON_SERIAL_NUMBER', ''), ('JOURNAL_STREAM', '7:57174'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('JETSON_CODENAME', 'P3768'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/unitree/anaconda3/condabin:/home/unitree/unitree_ros2/cyclonedds_ws/install/global_fusion/bin:/home/unitree/unitree_ros2/cyclonedds_ws/install/camera_models/bin:/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/home/unitree/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/3233,unix/ubuntu:/tmp/.ICE-unix/3233'), ('INVOCATION_ID', '9446a2c983a448948e0e1e9f000fcb55'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/db43a657_5b17_44f8_b254_2dda9547b326'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('JETSON_SOC', 'tegra23x'), ('GNOME_TERMINAL_SERVICE', ':1.80'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/code/wsy/git/ws_livox/install/livox_ros_driver2:/home/unitree/code/wsy/git/ws_fastlio/install/fast_lio:/home/unitree/unitree_ros2/cyclonedds_ws/install/go2_cpp_utils:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/unitree/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/unitree_ros2/cyclonedds_ws/install/loop_fusion:/home/unitree/unitree_ros2/cyclonedds_ws/install/global_fusion:/home/unitree/unitree_ros2/cyclonedds_ws/install/camera_models:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('CONDA_PYTHON_EXE', '/home/unitree/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('JETSON_CUDA_ARCH_BIN', '8.7'), ('PWD', '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/unitree/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/code/wsy/unitree_sdk2_python:/home/unitree/anaconda3/envs/unitree/lib/python3.8/site-packages:/home/unitree/code/wsy/git/ws_livox/install/livox_ros_driver2/lib/python3.8/site-packages:/home/unitree/code/wsy/git/ws_fastlio/install/fast_lio/lib/python3.8/site-packages:/home/unitree/unitree_ros2/cyclonedds_ws/install/go2_cpp_utils/lib/python3.8/site-packages:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_go/lib/python3.8/site-packages:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_api/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('JETSON_JETPACK', '5.1.1'), ('CMAKE_PREFIX_PATH', '/home/unitree/code/wsy/git/ws_livox/install/livox_ros_driver2:/home/unitree/code/wsy/git/ws_fastlio/install/fast_lio:/home/unitree/unitree_ros2/cyclonedds_ws/install/go2_cpp_utils:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/unitree/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/unitree_ros2/cyclonedds_ws/install/loop_fusion:/home/unitree/unitree_ros2/cyclonedds_ws/install/global_fusion:/home/unitree/unitree_ros2/cyclonedds_ws/install/camera_models:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy'), ('JETSON_P_NUMBER', 'p3767-0003')]), 'shell': False}
+[0.321294] (-) TimerEvent: {}
+[0.422099] (-) TimerEvent: {}
+[0.479010] (fast_lio) StdoutLine: {'line': b'-- The C compiler identification is GNU 9.4.0\n'}
+[0.522261] (-) TimerEvent: {}
+[0.622880] (-) TimerEvent: {}
+[0.639704] (fast_lio) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 9.4.0\n'}
+[0.652850] (fast_lio) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc\n'}
+[0.723062] (-) TimerEvent: {}
+[0.804090] (fast_lio) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc -- works\n'}
+[0.806325] (fast_lio) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.823153] (-) TimerEvent: {}
+[0.923857] (-) TimerEvent: {}
+[0.959608] (fast_lio) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.979412] (fast_lio) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.980345] (fast_lio) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.985957] (fast_lio) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++\n'}
+[1.024018] (-) TimerEvent: {}
+[1.124634] (-) TimerEvent: {}
+[1.162338] (fast_lio) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ -- works\n'}
+[1.164541] (fast_lio) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.224780] (-) TimerEvent: {}
+[1.325407] (-) TimerEvent: {}
+[1.339106] (fast_lio) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.360628] (fast_lio) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.361556] (fast_lio) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.363382] (fast_lio) StderrLine: {'line': b'Current CPU archtecture: aarch64\n'}
+[1.425543] (-) TimerEvent: {}
+[1.526131] (-) TimerEvent: {}
+[1.626735] (-) TimerEvent: {}
+[1.727367] (-) TimerEvent: {}
+[1.828000] (-) TimerEvent: {}
+[1.928660] (-) TimerEvent: {}
+[2.029293] (-) TimerEvent: {}
+[2.129929] (-) TimerEvent: {}
+[2.169236] (fast_lio) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found version "3.8.10") \n'}
+[2.182037] (fast_lio) StdoutLine: {'line': b'-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)\n'}
+[2.230135] (-) TimerEvent: {}
+[2.245481] (fast_lio) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") \n'}
+[2.246034] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.330256] (-) TimerEvent: {}
+[2.430876] (-) TimerEvent: {}
+[2.531499] (-) TimerEvent: {}
+[2.632147] (-) TimerEvent: {}
+[2.697201] (fast_lio) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[2.732307] (-) TimerEvent: {}
+[2.778897] (fast_lio) StdoutLine: {'line': b'-- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)\n'}
+[2.832545] (-) TimerEvent: {}
+[2.886668] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.907085] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)\n'}
+[2.932690] (-) TimerEvent: {}
+[3.033335] (-) TimerEvent: {}
+[3.133997] (-) TimerEvent: {}
+[3.145038] (fast_lio) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "1.1.1f")  \n'}
+[3.210922] (fast_lio) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/foxy/include  \n'}
+[3.234177] (-) TimerEvent: {}
+[3.334807] (-) TimerEvent: {}
+[3.403424] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.434949] (-) TimerEvent: {}
+[3.535608] (-) TimerEvent: {}
+[3.539471] (fast_lio) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)\n'}
+[3.544847] (fast_lio) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[3.547649] (fast_lio) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[3.635767] (-) TimerEvent: {}
+[3.713994] (fast_lio) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[3.714583] (fast_lio) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[3.735915] (-) TimerEvent: {}
+[3.836535] (-) TimerEvent: {}
+[3.879059] (fast_lio) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[3.881137] (fast_lio) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[3.936683] (-) TimerEvent: {}
+[4.037302] (-) TimerEvent: {}
+[4.137904] (-) TimerEvent: {}
+[4.198380] (fast_lio) StdoutLine: {'line': b'-- Found rclcpp_components: 2.4.3 (/opt/ros/foxy/share/rclcpp_components/cmake)\n'}
+[4.238095] (-) TimerEvent: {}
+[4.330961] (fast_lio) StdoutLine: {'line': b'-- Found geometry_msgs: 2.0.5 (/opt/ros/foxy/share/geometry_msgs/cmake)\n'}
+[4.338217] (-) TimerEvent: {}
+[4.402326] (fast_lio) StdoutLine: {'line': b'-- Found nav_msgs: 2.0.5 (/opt/ros/foxy/share/nav_msgs/cmake)\n'}
+[4.438394] (-) TimerEvent: {}
+[4.539042] (-) TimerEvent: {}
+[4.544571] (fast_lio) StdoutLine: {'line': b'-- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)\n'}
+[4.639203] (-) TimerEvent: {}
+[4.686494] (fast_lio) StdoutLine: {'line': b'-- Found std_srvs: 2.0.5 (/opt/ros/foxy/share/std_srvs/cmake)\n'}
+[4.711727] (fast_lio) StdoutLine: {'line': b'-- Found visualization_msgs: 2.0.5 (/opt/ros/foxy/share/visualization_msgs/cmake)\n'}
+[4.739370] (-) TimerEvent: {}
+[4.840015] (-) TimerEvent: {}
+[4.853504] (fast_lio) StdoutLine: {'line': b'-- Found pcl_ros: 2.2.1 (/opt/ros/foxy/share/pcl_ros/cmake)\n'}
+[4.940166] (-) TimerEvent: {}
+[5.040919] (-) TimerEvent: {}
+[5.141519] (-) TimerEvent: {}
+[5.242178] (-) TimerEvent: {}
+[5.342857] (-) TimerEvent: {}
+[5.397452] (fast_lio) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/foxy/share/eigen3_cmake_module/cmake)\n'}
+[5.406738] (fast_lio) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.3.9") \n'}
+[5.443023] (-) TimerEvent: {}
+[5.543667] (-) TimerEvent: {}
+[5.644300] (-) TimerEvent: {}
+[5.744918] (-) TimerEvent: {}
+[5.845520] (-) TimerEvent: {}
+[5.946122] (-) TimerEvent: {}
+[6.046761] (-) TimerEvent: {}
+[6.092173] (fast_lio) StdoutLine: {'line': b"-- Checking for module 'eigen3'\n"}
+[6.137330] (fast_lio) StdoutLine: {'line': b'--   Found eigen3, version 3.3.9\n'}
+[6.147269] (-) TimerEvent: {}
+[6.248092] (-) TimerEvent: {}
+[6.251795] (fast_lio) StdoutLine: {'line': b'-- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") \n'}
+[6.252252] (fast_lio) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.3.7)\n'}
+[6.348249] (-) TimerEvent: {}
+[6.424217] (fast_lio) StdoutLine: {'line': b"-- Checking for module 'flann'\n"}
+[6.448396] (-) TimerEvent: {}
+[6.466378] (fast_lio) StdoutLine: {'line': b'--   Found flann, version 1.9.1\n'}
+[6.548567] (-) TimerEvent: {}
+[6.583941] (fast_lio) StdoutLine: {'line': b'-- Found FLANN: /usr/lib/aarch64-linux-gnu/libflann_cpp.so  \n'}
+[6.648730] (-) TimerEvent: {}
+[6.705953] (fast_lio) StdoutLine: {'line': b'-- The imported target "vtkParseOGLExt" references the file\n'}
+[6.706470] (fast_lio) StdoutLine: {'line': b'   "/usr/bin/vtkParseOGLExt-7.1"\n'}
+[6.706663] (fast_lio) StdoutLine: {'line': b'but this file does not exist.  Possible reasons include:\n'}
+[6.706817] (fast_lio) StdoutLine: {'line': b'* The file was deleted, renamed, or moved to another location.\n'}
+[6.706959] (fast_lio) StdoutLine: {'line': b'* An install or uninstall procedure did not complete successfully.\n'}
+[6.707094] (fast_lio) StdoutLine: {'line': b'* The installation package was faulty and contained\n'}
+[6.707259] (fast_lio) StdoutLine: {'line': b'   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"\n'}
+[6.707407] (fast_lio) StdoutLine: {'line': b'but not all the files it references.\n'}
+[6.707537] (fast_lio) StdoutLine: {'line': b'\n'}
+[6.708222] (fast_lio) StdoutLine: {'line': b'-- The imported target "vtkRenderingPythonTkWidgets" references the file\n'}
+[6.708412] (fast_lio) StdoutLine: {'line': b'   "/usr/lib/aarch64-linux-gnu/libvtkRenderingPythonTkWidgets.so"\n'}
+[6.708559] (fast_lio) StdoutLine: {'line': b'but this file does not exist.  Possible reasons include:\n'}
+[6.708682] (fast_lio) StdoutLine: {'line': b'* The file was deleted, renamed, or moved to another location.\n'}
+[6.708804] (fast_lio) StdoutLine: {'line': b'* An install or uninstall procedure did not complete successfully.\n'}
+[6.708924] (fast_lio) StdoutLine: {'line': b'* The installation package was faulty and contained\n'}
+[6.709044] (fast_lio) StdoutLine: {'line': b'   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"\n'}
+[6.709161] (fast_lio) StdoutLine: {'line': b'but not all the files it references.\n'}
+[6.709278] (fast_lio) StdoutLine: {'line': b'\n'}
+[6.709925] (fast_lio) StdoutLine: {'line': b'-- The imported target "vtk" references the file\n'}
+[6.710062] (fast_lio) StdoutLine: {'line': b'   "/usr/bin/vtk"\n'}
+[6.710182] (fast_lio) StdoutLine: {'line': b'but this file does not exist.  Possible reasons include:\n'}
+[6.710299] (fast_lio) StdoutLine: {'line': b'* The file was deleted, renamed, or moved to another location.\n'}
+[6.710514] (fast_lio) StdoutLine: {'line': b'* An install or uninstall procedure did not complete successfully.\n'}
+[6.710638] (fast_lio) StdoutLine: {'line': b'* The installation package was faulty and contained\n'}
+[6.710756] (fast_lio) StdoutLine: {'line': b'   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"\n'}
+[6.710871] (fast_lio) StdoutLine: {'line': b'but not all the files it references.\n'}
+[6.710985] (fast_lio) StdoutLine: {'line': b'\n'}
+[6.711098] (fast_lio) StdoutLine: {'line': b'-- The imported target "pvtk" references the file\n'}
+[6.711250] (fast_lio) StdoutLine: {'line': b'   "/usr/bin/pvtk"\n'}
+[6.711396] (fast_lio) StdoutLine: {'line': b'but this file does not exist.  Possible reasons include:\n'}
+[6.711518] (fast_lio) StdoutLine: {'line': b'* The file was deleted, renamed, or moved to another location.\n'}
+[6.711637] (fast_lio) StdoutLine: {'line': b'* An install or uninstall procedure did not complete successfully.\n'}
+[6.711752] (fast_lio) StdoutLine: {'line': b'* The installation package was faulty and contained\n'}
+[6.711869] (fast_lio) StdoutLine: {'line': b'   "/usr/lib/cmake/vtk-7.1/VTKTargets.cmake"\n'}
+[6.711984] (fast_lio) StdoutLine: {'line': b'but not all the files it references.\n'}
+[6.712097] (fast_lio) StdoutLine: {'line': b'\n'}
+[6.748869] (-) TimerEvent: {}
+[6.761021] (fast_lio) StdoutLine: {'line': b"-- Checking for module 'libusb-1.0'\n"}
+[6.805890] (fast_lio) StdoutLine: {'line': b'--   Found libusb-1.0, version 1.0.23\n'}
+[6.849022] (-) TimerEvent: {}
+[6.918865] (fast_lio) StdoutLine: {'line': b'-- Found USB_10: /usr/lib/aarch64-linux-gnu/libusb-1.0.so  \n'}
+[6.949192] (-) TimerEvent: {}
+[7.049883] (-) TimerEvent: {}
+[7.080087] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)\n'}
+[7.150055] (-) TimerEvent: {}
+[7.250557] (fast_lio) StdoutLine: {'line': b'-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)\n'}
+[7.251040] (-) TimerEvent: {}
+[7.279830] (fast_lio) StdoutLine: {'line': b'-- Found libusb-1.0: /usr/include  \n'}
+[7.295042] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)\n'}
+[7.309498] (fast_lio) StdoutLine: {'line': b'-- OpenNI2 found (include: /usr/include/openni2, lib: /usr/lib/libOpenNI2.so)\n'}
+[7.351259] (-) TimerEvent: {}
+[7.378425] (fast_lio) StdoutLine: {'line': b'-- Found Qhull: optimized;/usr/lib/aarch64-linux-gnu/libqhull.so;debug;/usr/lib/aarch64-linux-gnu/libqhull.so  \n'}
+[7.378962] (fast_lio) StdoutLine: {'line': b'-- QHULL found (include: /usr/include, lib: optimized;/usr/lib/aarch64-linux-gnu/libqhull.so;debug;/usr/lib/aarch64-linux-gnu/libqhull.so)\n'}
+[7.393389] (fast_lio) StdoutLine: {'line': b'-- OpenNI found (include: /usr/include/ni, lib: /usr/lib/libOpenNI.so)\n'}
+[7.419575] (fast_lio) StdoutLine: {'line': b'-- Found PCL_COMMON: /usr/lib/aarch64-linux-gnu/libpcl_common.so  \n'}
+[7.422257] (fast_lio) StdoutLine: {'line': b'-- Found PCL_KDTREE: /usr/lib/aarch64-linux-gnu/libpcl_kdtree.so  \n'}
+[7.424856] (fast_lio) StdoutLine: {'line': b'-- Found PCL_OCTREE: /usr/lib/aarch64-linux-gnu/libpcl_octree.so  \n'}
+[7.427416] (fast_lio) StdoutLine: {'line': b'-- Found PCL_SEARCH: /usr/lib/aarch64-linux-gnu/libpcl_search.so  \n'}
+[7.429942] (fast_lio) StdoutLine: {'line': b'-- Found PCL_SAMPLE_CONSENSUS: /usr/lib/aarch64-linux-gnu/libpcl_sample_consensus.so  \n'}
+[7.432525] (fast_lio) StdoutLine: {'line': b'-- Found PCL_FILTERS: /usr/lib/aarch64-linux-gnu/libpcl_filters.so  \n'}
+[7.433630] (fast_lio) StdoutLine: {'line': b'-- Found PCL_2D: /usr/include/pcl-1.10  \n'}
+[7.434657] (fast_lio) StdoutLine: {'line': b'-- Found PCL_GEOMETRY: /usr/include/pcl-1.10  \n'}
+[7.437204] (fast_lio) StdoutLine: {'line': b'-- Found PCL_IO: /usr/lib/aarch64-linux-gnu/libpcl_io.so  \n'}
+[7.439830] (fast_lio) StdoutLine: {'line': b'-- Found PCL_FEATURES: /usr/lib/aarch64-linux-gnu/libpcl_features.so  \n'}
+[7.442398] (fast_lio) StdoutLine: {'line': b'-- Found PCL_ML: /usr/lib/aarch64-linux-gnu/libpcl_ml.so  \n'}
+[7.444905] (fast_lio) StdoutLine: {'line': b'-- Found PCL_SEGMENTATION: /usr/lib/aarch64-linux-gnu/libpcl_segmentation.so  \n'}
+[7.447735] (fast_lio) StdoutLine: {'line': b'-- Found PCL_VISUALIZATION: /usr/lib/aarch64-linux-gnu/libpcl_visualization.so  \n'}
+[7.450430] (fast_lio) StdoutLine: {'line': b'-- Found PCL_SURFACE: /usr/lib/aarch64-linux-gnu/libpcl_surface.so  \n'}
+[7.451269] (-) TimerEvent: {}
+[7.452996] (fast_lio) StdoutLine: {'line': b'-- Found PCL_REGISTRATION: /usr/lib/aarch64-linux-gnu/libpcl_registration.so  \n'}
+[7.455844] (fast_lio) StdoutLine: {'line': b'-- Found PCL_KEYPOINTS: /usr/lib/aarch64-linux-gnu/libpcl_keypoints.so  \n'}
+[7.458508] (fast_lio) StdoutLine: {'line': b'-- Found PCL_TRACKING: /usr/lib/aarch64-linux-gnu/libpcl_tracking.so  \n'}
+[7.461187] (fast_lio) StdoutLine: {'line': b'-- Found PCL_RECOGNITION: /usr/lib/aarch64-linux-gnu/libpcl_recognition.so  \n'}
+[7.464061] (fast_lio) StdoutLine: {'line': b'-- Found PCL_STEREO: /usr/lib/aarch64-linux-gnu/libpcl_stereo.so  \n'}
+[7.466678] (fast_lio) StdoutLine: {'line': b'-- Found PCL_APPS: /usr/lib/aarch64-linux-gnu/libpcl_apps.so  \n'}
+[7.468847] (fast_lio) StdoutLine: {'line': b'-- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.10  \n'}
+[7.471126] (fast_lio) StdoutLine: {'line': b'-- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.10  \n'}
+[7.473817] (fast_lio) StdoutLine: {'line': b'-- Found PCL_OUTOFCORE: /usr/lib/aarch64-linux-gnu/libpcl_outofcore.so  \n'}
+[7.476623] (fast_lio) StdoutLine: {'line': b'-- Found PCL_PEOPLE: /usr/lib/aarch64-linux-gnu/libpcl_people.so  \n'}
+[7.551438] (-) TimerEvent: {}
+[7.652078] (-) TimerEvent: {}
+[7.752732] (-) TimerEvent: {}
+[7.853342] (-) TimerEvent: {}
+[7.914496] (fast_lio) StdoutLine: {'line': b'-- Found livox_ros_driver2: 1.0.0 (/home/unitree/code/wsy/git/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake)\n'}
+[7.953494] (-) TimerEvent: {}
+[8.054143] (-) TimerEvent: {}
+[8.149619] (fast_lio) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)\n'}
+[8.154251] (-) TimerEvent: {}
+[8.179082] (fast_lio) StderrLine: {'line': b'CMake Warning (dev) at CMakeLists.txt:81 (find_package):\n'}
+[8.179553] (fast_lio) StderrLine: {'line': b'  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.\n'}
+[8.179730] (fast_lio) StderrLine: {'line': b'  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy\n'}
+[8.179879] (fast_lio) StderrLine: {'line': b'  command to set the policy and suppress this warning.\n'}
+[8.180017] (fast_lio) StderrLine: {'line': b'\n'}
+[8.180152] (fast_lio) StderrLine: {'line': b'  CMake variable PCL_ROOT is set to:\n'}
+[8.180278] (fast_lio) StderrLine: {'line': b'\n'}
+[8.180400] (fast_lio) StderrLine: {'line': b'    /usr\n'}
+[8.180519] (fast_lio) StderrLine: {'line': b'\n'}
+[8.180638] (fast_lio) StderrLine: {'line': b'  For compatibility, CMake is ignoring the variable.\n'}
+[8.180756] (fast_lio) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[8.180914] (fast_lio) StderrLine: {'line': b'\n'}
+[8.192082] (fast_lio) StderrLine: {'line': b'Eigen:/usr/local/include/eigen3\n'}
+[8.192501] (fast_lio) StdoutLine: {'line': b'-- PCL: /usr/include/pcl-1.10\n'}
+[8.242850] (fast_lio) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") \n'}
+[8.254400] (-) TimerEvent: {}
+[8.354986] (-) TimerEvent: {}
+[8.455617] (-) TimerEvent: {}
+[8.532450] (fast_lio) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)\n'}
+[8.555766] (-) TimerEvent: {}
+[8.656376] (-) TimerEvent: {}
+[8.756992] (-) TimerEvent: {}
+[8.778765] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[8.799156] (fast_lio) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[8.852977] (fast_lio) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") \n'}
+[8.857146] (-) TimerEvent: {}
+[8.858073] (fast_lio) StdoutLine: {'line': b'-- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)\n'}
+[8.910869] (fast_lio) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") \n'}
+[8.911580] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[8.911769] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8\n'}
+[8.911919] (fast_lio) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.8.so\n'}
+[8.957327] (-) TimerEvent: {}
+[8.961148] (fast_lio) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[9.057478] (-) TimerEvent: {}
+[9.158112] (-) TimerEvent: {}
+[9.182024] (fast_lio) StdoutLine: {'line': b'-- Configuring done\n'}
+[9.258264] (-) TimerEvent: {}
+[9.358886] (-) TimerEvent: {}
+[9.407331] (fast_lio) StdoutLine: {'line': b'-- Generating done\n'}
+[9.416329] (fast_lio) StdoutLine: {'line': b'-- Build files have been written to: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio\n'}
+[9.459045] (-) TimerEvent: {}
+[9.466444] (fast_lio) CommandEnded: {'returncode': 0}
+[9.468508] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'build'}
+[9.470238] (fast_lio) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio', '--', '-j6', '-l6'], 'cwd': '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '3198'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/code/wsy/git/ws_livox/install/livox_ros_driver2/lib:/home/unitree/code/wsy/git/ws_fastlio/install/fast_lio/lib:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_go/lib:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_api/lib:/home/unitree/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/unitree_ros2/cyclonedds_ws/install/camera_models/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CONDA_SHLVL', '0'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/launch'), ('DESKTOP_SESSION', 'ubuntu'), ('JETSON_L4T', '35.3.1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('JETSON_MODEL', 'NVIDIA Orin Nano Developer Kit'), ('MANAGERPID', '3010'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/code/wsy/git/ws_livox/install:/home/unitree/code/wsy/git/ws_fastlio/install:/home/unitree/unitree_ros2/cyclonedds_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JETSON_MODULE', 'NVIDIA Jetson Orin Nano (8GB ram)'), ('JETSON_SERIAL_NUMBER', ''), ('JOURNAL_STREAM', '7:57174'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('JETSON_CODENAME', 'P3768'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/unitree/anaconda3/condabin:/home/unitree/unitree_ros2/cyclonedds_ws/install/global_fusion/bin:/home/unitree/unitree_ros2/cyclonedds_ws/install/camera_models/bin:/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/home/unitree/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/3233,unix/ubuntu:/tmp/.ICE-unix/3233'), ('INVOCATION_ID', '9446a2c983a448948e0e1e9f000fcb55'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/db43a657_5b17_44f8_b254_2dda9547b326'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('JETSON_SOC', 'tegra23x'), ('GNOME_TERMINAL_SERVICE', ':1.80'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/code/wsy/git/ws_livox/install/livox_ros_driver2:/home/unitree/code/wsy/git/ws_fastlio/install/fast_lio:/home/unitree/unitree_ros2/cyclonedds_ws/install/go2_cpp_utils:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/unitree/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/unitree_ros2/cyclonedds_ws/install/loop_fusion:/home/unitree/unitree_ros2/cyclonedds_ws/install/global_fusion:/home/unitree/unitree_ros2/cyclonedds_ws/install/camera_models:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('CONDA_PYTHON_EXE', '/home/unitree/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('JETSON_CUDA_ARCH_BIN', '8.7'), ('PWD', '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/unitree/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/code/wsy/unitree_sdk2_python:/home/unitree/anaconda3/envs/unitree/lib/python3.8/site-packages:/home/unitree/code/wsy/git/ws_livox/install/livox_ros_driver2/lib/python3.8/site-packages:/home/unitree/code/wsy/git/ws_fastlio/install/fast_lio/lib/python3.8/site-packages:/home/unitree/unitree_ros2/cyclonedds_ws/install/go2_cpp_utils/lib/python3.8/site-packages:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_go/lib/python3.8/site-packages:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_api/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('JETSON_JETPACK', '5.1.1'), ('CMAKE_PREFIX_PATH', '/home/unitree/code/wsy/git/ws_livox/install/livox_ros_driver2:/home/unitree/code/wsy/git/ws_fastlio/install/fast_lio:/home/unitree/unitree_ros2/cyclonedds_ws/install/go2_cpp_utils:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/unitree/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/unitree_ros2/cyclonedds_ws/install/loop_fusion:/home/unitree/unitree_ros2/cyclonedds_ws/install/global_fusion:/home/unitree/unitree_ros2/cyclonedds_ws/install/camera_models:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy'), ('JETSON_P_NUMBER', 'p3767-0003')]), 'shell': False}
+[9.559292] (-) TimerEvent: {}
+[9.582675] (fast_lio) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[9.583269] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fast_lio__cpp\x1b[0m\n'}
+[9.613208] (fast_lio) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[9.659410] (-) TimerEvent: {}
+[9.760027] (-) TimerEvent: {}
+[9.860638] (-) TimerEvent: {}
+[9.961269] (-) TimerEvent: {}
+[10.061885] (-) TimerEvent: {}
+[10.162511] (-) TimerEvent: {}
+[10.244949] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fast_lio__rosidl_generator_c\x1b[0m\n'}
+[10.262682] (-) TimerEvent: {}
+[10.283868] (fast_lio) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_generator_c.dir/rosidl_generator_c/fast_lio/msg/detail/pose6_d__functions.c.o\x1b[0m\n'}
+[10.315114] (fast_lio) StdoutLine: {'line': b'[  8%] Built target fast_lio__cpp\n'}
+[10.346844] (fast_lio) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[10.347529] (fast_lio) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[10.351917] (fast_lio) StdoutLine: {'line': b'[ 17%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[10.362843] (-) TimerEvent: {}
+[10.463456] (-) TimerEvent: {}
+[10.535499] (fast_lio) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library libfast_lio__rosidl_generator_c.so\x1b[0m\n'}
+[10.563623] (-) TimerEvent: {}
+[10.619910] (fast_lio) StdoutLine: {'line': b'[ 20%] Built target fast_lio__rosidl_generator_c\n'}
+[10.645682] (fast_lio) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[10.646167] (fast_lio) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[10.663776] (-) TimerEvent: {}
+[10.764409] (-) TimerEvent: {}
+[10.865769] (-) TimerEvent: {}
+[10.935975] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fast_lio__rosidl_typesupport_cpp\x1b[0m\n'}
+[10.965943] (-) TimerEvent: {}
+[10.969742] (fast_lio) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/fast_lio/msg/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[10.990031] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fast_lio__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[10.994108] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fast_lio__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[11.024471] (fast_lio) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/fast_lio/msg/detail/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[11.038135] (fast_lio) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/fast_lio/msg/detail/dds_fastrtps/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[11.066115] (-) TimerEvent: {}
+[11.166769] (-) TimerEvent: {}
+[11.232976] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fast_lio__rosidl_typesupport_c\x1b[0m\n'}
+[11.266177] (fast_lio) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_c.dir/rosidl_typesupport_c/fast_lio/msg/pose6_d__type_support.cpp.o\x1b[0m\n'}
+[11.266855] (-) TimerEvent: {}
+[11.350754] (fast_lio) StdoutLine: {'line': b'[ 40%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_c.so\x1b[0m\n'}
+[11.357855] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fast_lio__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[11.367090] (-) TimerEvent: {}
+[11.390468] (fast_lio) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/fast_lio/msg/detail/pose6_d__type_support.c.o\x1b[0m\n'}
+[11.465925] (fast_lio) StdoutLine: {'line': b'[ 42%] Built target fast_lio__rosidl_typesupport_c\n'}
+[11.467208] (-) TimerEvent: {}
+[11.482847] (fast_lio) StdoutLine: {'line': b'[ 45%] \x1b[32m\x1b[1mLinking C shared library libfast_lio__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[11.556023] (fast_lio) StdoutLine: {'line': b'[ 45%] Built target fast_lio__rosidl_typesupport_introspection_c\n'}
+[11.567365] (-) TimerEvent: {}
+[11.668058] (-) TimerEvent: {}
+[11.691729] (fast_lio) StdoutLine: {'line': b'[ 48%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[11.768523] (-) TimerEvent: {}
+[11.780466] (fast_lio) StdoutLine: {'line': b'[ 48%] Built target fast_lio__rosidl_typesupport_cpp\n'}
+[11.801942] (fast_lio) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[11.868703] (-) TimerEvent: {}
+[11.893382] (fast_lio) StdoutLine: {'line': b'[ 51%] Built target fast_lio__rosidl_typesupport_introspection_cpp\n'}
+[11.968871] (-) TimerEvent: {}
+[12.069549] (-) TimerEvent: {}
+[12.103854] (fast_lio) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[12.169717] (-) TimerEvent: {}
+[12.270341] (-) TimerEvent: {}
+[12.310451] (fast_lio) StdoutLine: {'line': b'[ 54%] Built target fast_lio__rosidl_typesupport_fastrtps_cpp\n'}
+[12.337393] (fast_lio) StdoutLine: {'line': b'[ 57%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[12.370510] (-) TimerEvent: {}
+[12.471124] (-) TimerEvent: {}
+[12.571944] (-) TimerEvent: {}
+[12.672584] (-) TimerEvent: {}
+[12.773180] (-) TimerEvent: {}
+[12.873799] (-) TimerEvent: {}
+[12.944509] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fast_lio__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[12.973963] (-) TimerEvent: {}
+[12.979696] (fast_lio) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/fast_lio/msg/detail/pose6_d__type_support_c.cpp.o\x1b[0m\n'}
+[13.074116] (-) TimerEvent: {}
+[13.174719] (-) TimerEvent: {}
+[13.275355] (-) TimerEvent: {}
+[13.376007] (-) TimerEvent: {}
+[13.476654] (-) TimerEvent: {}
+[13.577373] (-) TimerEvent: {}
+[13.678021] (-) TimerEvent: {}
+[13.778668] (-) TimerEvent: {}
+[13.826284] (fast_lio) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX shared library libfast_lio__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[13.878841] (-) TimerEvent: {}
+[13.979537] (-) TimerEvent: {}
+[14.025983] (fast_lio) StdoutLine: {'line': b'[ 62%] Built target fast_lio__rosidl_typesupport_fastrtps_c\n'}
+[14.051885] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fast_lio\x1b[0m\n'}
+[14.079684] (-) TimerEvent: {}
+[14.081197] (fast_lio) StdoutLine: {'line': b'[ 62%] Built target fast_lio\n'}
+[14.107001] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fast_lio__py\x1b[0m\n'}
+[14.107588] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fastlio_mapping\x1b[0m\n'}
+[14.134512] (fast_lio) StdoutLine: {'line': b'[ 65%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[14.179838] (-) TimerEvent: {}
+[14.280471] (-) TimerEvent: {}
+[14.381072] (-) TimerEvent: {}
+[14.481706] (-) TimerEvent: {}
+[14.489916] (fast_lio) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/laserMapping.cpp.o\x1b[0m\n'}
+[14.490459] (fast_lio) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/src/preprocess.cpp.o\x1b[0m\n'}
+[14.490646] (fast_lio) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/fastlio_mapping.dir/include/ikd-Tree/ikd_Tree.cpp.o\x1b[0m\n'}
+[14.581890] (-) TimerEvent: {}
+[14.682540] (-) TimerEvent: {}
+[14.783193] (-) TimerEvent: {}
+[14.883876] (-) TimerEvent: {}
+[14.984512] (-) TimerEvent: {}
+[15.085119] (-) TimerEvent: {}
+[15.185745] (-) TimerEvent: {}
+[15.286427] (-) TimerEvent: {}
+[15.343827] (fast_lio) StdoutLine: {'line': b'[ 74%] Built target fast_lio__py\n'}
+[15.373571] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fast_lio__python\x1b[0m\n'}
+[15.387669] (-) TimerEvent: {}
+[15.427829] (fast_lio) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/fast_lio__python.dir/rosidl_generator_py/fast_lio/msg/_pose6_d_s.c.o\x1b[0m\n'}
+[15.487840] (-) TimerEvent: {}
+[15.588481] (-) TimerEvent: {}
+[15.689636] (-) TimerEvent: {}
+[15.764388] (fast_lio) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fast_lio/libfast_lio__python.so\x1b[0m\n'}
+[15.789994] (-) TimerEvent: {}
+[15.863674] (fast_lio) StdoutLine: {'line': b'[ 80%] Built target fast_lio__python\n'}
+[15.890209] (-) TimerEvent: {}
+[15.899536] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fast_lio__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[15.900005] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fast_lio__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[15.923181] (fast_lio) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target fast_lio__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[15.947210] (fast_lio) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[15.972714] (fast_lio) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[15.975197] (fast_lio) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/fast_lio__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/fast_lio/_fast_lio_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[15.991093] (-) TimerEvent: {}
+[16.092197] (-) TimerEvent: {}
+[16.193139] (-) TimerEvent: {}
+[16.238208] (fast_lio) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so\x1b[0m\n'}
+[16.282947] (fast_lio) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking CXX shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so\x1b[0m\n'}
+[16.291967] (fast_lio) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so\x1b[0m\n'}
+[16.293229] (-) TimerEvent: {}
+[16.395842] (-) TimerEvent: {}
+[16.398217] (fast_lio) StdoutLine: {'line': b'[ 97%] Built target fast_lio__rosidl_typesupport_introspection_c__pyext\n'}
+[16.410793] (fast_lio) StdoutLine: {'line': b'[ 97%] Built target fast_lio__rosidl_typesupport_c__pyext\n'}
+[16.439138] (fast_lio) StdoutLine: {'line': b'[ 97%] Built target fast_lio__rosidl_typesupport_fastrtps_c__pyext\n'}
+[16.496020] (-) TimerEvent: {}
+[16.596715] (-) TimerEvent: {}
+[16.697356] (-) TimerEvent: {}
+[16.797999] (-) TimerEvent: {}
+[16.898649] (-) TimerEvent: {}
+[16.999320] (-) TimerEvent: {}
+[17.099938] (-) TimerEvent: {}
+[17.200566] (-) TimerEvent: {}
+[17.301196] (-) TimerEvent: {}
+[17.401830] (-) TimerEvent: {}
+[17.502721] (-) TimerEvent: {}
+[17.603370] (-) TimerEvent: {}
+[17.703988] (-) TimerEvent: {}
+[17.804595] (-) TimerEvent: {}
+[17.905195] (-) TimerEvent: {}
+[18.005844] (-) TimerEvent: {}
+[18.106511] (-) TimerEvent: {}
+[18.207190] (-) TimerEvent: {}
+[18.307985] (-) TimerEvent: {}
+[18.409916] (-) TimerEvent: {}
+[18.510584] (-) TimerEvent: {}
+[18.611297] (-) TimerEvent: {}
+[18.711985] (-) TimerEvent: {}
+[18.814188] (-) TimerEvent: {}
+[18.914845] (-) TimerEvent: {}
+[19.016789] (-) TimerEvent: {}
+[19.118866] (-) TimerEvent: {}
+[19.220705] (-) TimerEvent: {}
+[19.322530] (-) TimerEvent: {}
+[19.423164] (-) TimerEvent: {}
+[19.523801] (-) TimerEvent: {}
+[19.624699] (-) TimerEvent: {}
+[19.725371] (-) TimerEvent: {}
+[19.826026] (-) TimerEvent: {}
+[19.927673] (-) TimerEvent: {}
+[20.028283] (-) TimerEvent: {}
+[20.131768] (-) TimerEvent: {}
+[20.232378] (-) TimerEvent: {}
+[20.332986] (-) TimerEvent: {}
+[20.433636] (-) TimerEvent: {}
+[20.534296] (-) TimerEvent: {}
+[20.634995] (-) TimerEvent: {}
+[20.735923] (-) TimerEvent: {}
+[20.836587] (-) TimerEvent: {}
+[20.937246] (-) TimerEvent: {}
+[21.037927] (-) TimerEvent: {}
+[21.138593] (-) TimerEvent: {}
+[21.239369] (-) TimerEvent: {}
+[21.339997] (-) TimerEvent: {}
+[21.440620] (-) TimerEvent: {}
+[21.541461] (-) TimerEvent: {}
+[21.642084] (-) TimerEvent: {}
+[21.742743] (-) TimerEvent: {}
+[21.843375] (-) TimerEvent: {}
+[21.943996] (-) TimerEvent: {}
+[22.044598] (-) TimerEvent: {}
+[22.145583] (-) TimerEvent: {}
+[22.246189] (-) TimerEvent: {}
+[22.346819] (-) TimerEvent: {}
+[22.447495] (-) TimerEvent: {}
+[22.548127] (-) TimerEvent: {}
+[22.648769] (-) TimerEvent: {}
+[22.749430] (-) TimerEvent: {}
+[22.850118] (-) TimerEvent: {}
+[22.950778] (-) TimerEvent: {}
+[23.051549] (-) TimerEvent: {}
+[23.152492] (-) TimerEvent: {}
+[23.254357] (-) TimerEvent: {}
+[23.355000] (-) TimerEvent: {}
+[23.455644] (-) TimerEvent: {}
+[23.556377] (-) TimerEvent: {}
+[23.657072] (-) TimerEvent: {}
+[23.757753] (-) TimerEvent: {}
+[23.858484] (-) TimerEvent: {}
+[23.959102] (-) TimerEvent: {}
+[24.059764] (-) TimerEvent: {}
+[24.160432] (-) TimerEvent: {}
+[24.261296] (-) TimerEvent: {}
+[24.362820] (-) TimerEvent: {}
+[24.463700] (-) TimerEvent: {}
+[24.564354] (-) TimerEvent: {}
+[24.664988] (-) TimerEvent: {}
+[24.765620] (-) TimerEvent: {}
+[24.866263] (-) TimerEvent: {}
+[24.967159] (-) TimerEvent: {}
+[25.067801] (-) TimerEvent: {}
+[25.168432] (-) TimerEvent: {}
+[25.269069] (-) TimerEvent: {}
+[25.369704] (-) TimerEvent: {}
+[25.470340] (-) TimerEvent: {}
+[25.571005] (-) TimerEvent: {}
+[25.671670] (-) TimerEvent: {}
+[25.772355] (-) TimerEvent: {}
+[25.872966] (-) TimerEvent: {}
+[25.973612] (-) TimerEvent: {}
+[26.074249] (-) TimerEvent: {}
+[26.174935] (-) TimerEvent: {}
+[26.275597] (-) TimerEvent: {}
+[26.376241] (-) TimerEvent: {}
+[26.476897] (-) TimerEvent: {}
+[26.577505] (-) TimerEvent: {}
+[26.678241] (-) TimerEvent: {}
+[26.778901] (-) TimerEvent: {}
+[26.841666] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/preprocessor/tuple/elem.hpp:23\x1b[m\x1b[K,\n'}
+[26.842335] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/preprocessor/arithmetic/add.hpp:21\x1b[m\x1b[K,\n'}
+[26.842522] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/preprocessor/def_params_tail.hpp:66\x1b[m\x1b[K,\n'}
+[26.842698] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/na_spec.hpp:28\x1b[m\x1b[K,\n'}
+[26.842834] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/not.hpp:20\x1b[m\x1b[K,\n'}
+[26.842961] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/assert.hpp:17\x1b[m\x1b[K,\n'}
+[26.843087] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_traits.h:48\x1b[m\x1b[K,\n'}
+[26.843251] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_cloud.h:50\x1b[m\x1b[K,\n'}
+[26.843388] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/conversions.h:49\x1b[m\x1b[K,\n'}
+[26.843512] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/foxy/include/pcl_conversions/pcl_conversions.h:46\x1b[m\x1b[K,\n'}
+[26.843669] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:3\x1b[m\x1b[K,\n'}
+[26.843817] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.cpp:1\x1b[m\x1b[K:\n'}
+[26.843948] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:83:105:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing uint16_t = uint16_t\x1b[m\x1b[K\xe2\x80\x99 is deprecated: use std::uint16_t instead of pcl::uint16_t [\x1b[01;35m\x1b[K-Wdeprecated-declarations\x1b[m\x1b[K]\n'}
+[26.844115] (fast_lio) StderrLine: {'line': b'   83 |                                                                           intensity)(float, time, time)(\x1b[01;35m\x1b[Kuint16_t\x1b[m\x1b[K, ring,\n'}
+[26.844242] (fast_lio) StderrLine: {'line': b'      |                                                                                                         \x1b[01;35m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[26.844591] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/PCLPointField.h:10\x1b[m\x1b[K,\n'}
+[26.844752] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/conversions.h:46\x1b[m\x1b[K,\n'}
+[26.844878] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/foxy/include/pcl_conversions/pcl_conversions.h:46\x1b[m\x1b[K,\n'}
+[26.845000] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:3\x1b[m\x1b[K,\n'}
+[26.845122] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.cpp:1\x1b[m\x1b[K:\n'}
+[26.845279] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/pcl_macros.h:94:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[26.845396] (fast_lio) StderrLine: {'line': b'   94 |   using \x1b[01;36m\x1b[Kuint16_t\x1b[m\x1b[K [[deprecated("use std::uint16_t instead of pcl::uint16_t")]] = std::uint16_t;\n'}
+[26.845545] (fast_lio) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[26.876588] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/preprocessor/tuple/elem.hpp:23\x1b[m\x1b[K,\n'}
+[26.877286] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/preprocessor/arithmetic/add.hpp:21\x1b[m\x1b[K,\n'}
+[26.877465] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/preprocessor/def_params_tail.hpp:66\x1b[m\x1b[K,\n'}
+[26.877656] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/na_spec.hpp:28\x1b[m\x1b[K,\n'}
+[26.877828] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/not.hpp:20\x1b[m\x1b[K,\n'}
+[26.877999] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/assert.hpp:17\x1b[m\x1b[K,\n'}
+[26.878135] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_traits.h:48\x1b[m\x1b[K,\n'}
+[26.878263] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_cloud.h:50\x1b[m\x1b[K,\n'}
+[26.878409] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/conversions.h:49\x1b[m\x1b[K,\n'}
+[26.878560] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/foxy/include/pcl_conversions/pcl_conversions.h:46\x1b[m\x1b[K,\n'}
+[26.878697] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:3\x1b[m\x1b[K,\n'}
+[26.878820] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.cpp:1\x1b[m\x1b[K:\n'}
+[26.878933] (-) TimerEvent: {}
+[26.879243] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:140:6:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing uint8_t = uint8_t\x1b[m\x1b[K\xe2\x80\x99 is deprecated: use std::uint8_t instead of pcl::uint8_t [\x1b[01;35m\x1b[K-Wdeprecated-declarations\x1b[m\x1b[K]\n'}
+[26.879455] (fast_lio) StderrLine: {'line': b'  140 |     (\x1b[01;35m\x1b[Kuint8_t\x1b[m\x1b[K, tag, tag)\n'}
+[26.879629] (fast_lio) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[26.879784] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/PCLPointField.h:10\x1b[m\x1b[K,\n'}
+[26.879915] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/conversions.h:46\x1b[m\x1b[K,\n'}
+[26.880068] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/foxy/include/pcl_conversions/pcl_conversions.h:46\x1b[m\x1b[K,\n'}
+[26.880192] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:3\x1b[m\x1b[K,\n'}
+[26.880312] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.cpp:1\x1b[m\x1b[K:\n'}
+[26.880432] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[26.880582] (fast_lio) StderrLine: {'line': b'   92 |   using \x1b[01;36m\x1b[Kuint8_t\x1b[m\x1b[K [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;\n'}
+[26.880711] (fast_lio) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[26.880829] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/preprocessor/tuple/elem.hpp:23\x1b[m\x1b[K,\n'}
+[26.880945] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/preprocessor/arithmetic/add.hpp:21\x1b[m\x1b[K,\n'}
+[26.881059] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/preprocessor/def_params_tail.hpp:66\x1b[m\x1b[K,\n'}
+[26.881173] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/na_spec.hpp:28\x1b[m\x1b[K,\n'}
+[26.881306] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/not.hpp:20\x1b[m\x1b[K,\n'}
+[26.881423] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/assert.hpp:17\x1b[m\x1b[K,\n'}
+[26.881538] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_traits.h:48\x1b[m\x1b[K,\n'}
+[26.881648] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_cloud.h:50\x1b[m\x1b[K,\n'}
+[26.881805] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/conversions.h:49\x1b[m\x1b[K,\n'}
+[26.881952] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/foxy/include/pcl_conversions/pcl_conversions.h:46\x1b[m\x1b[K,\n'}
+[26.882071] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:3\x1b[m\x1b[K,\n'}
+[26.882224] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.cpp:1\x1b[m\x1b[K:\n'}
+[26.882373] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:141:6:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing uint8_t = uint8_t\x1b[m\x1b[K\xe2\x80\x99 is deprecated: use std::uint8_t instead of pcl::uint8_t [\x1b[01;35m\x1b[K-Wdeprecated-declarations\x1b[m\x1b[K]\n'}
+[26.882524] (fast_lio) StderrLine: {'line': b'  141 |     (\x1b[01;35m\x1b[Kuint8_t\x1b[m\x1b[K, line, line)\n'}
+[26.882655] (fast_lio) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[26.882802] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/PCLPointField.h:10\x1b[m\x1b[K,\n'}
+[26.882925] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/conversions.h:46\x1b[m\x1b[K,\n'}
+[26.883041] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/foxy/include/pcl_conversions/pcl_conversions.h:46\x1b[m\x1b[K,\n'}
+[26.883157] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:3\x1b[m\x1b[K,\n'}
+[26.883348] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.cpp:1\x1b[m\x1b[K:\n'}
+[26.883484] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[26.883629] (fast_lio) StderrLine: {'line': b'   92 |   using \x1b[01;36m\x1b[Kuint8_t\x1b[m\x1b[K [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;\n'}
+[26.883757] (fast_lio) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[26.890708] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/preprocessor/tuple/elem.hpp:23\x1b[m\x1b[K,\n'}
+[26.891655] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/preprocessor/arithmetic/add.hpp:21\x1b[m\x1b[K,\n'}
+[26.891893] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/preprocessor/def_params_tail.hpp:66\x1b[m\x1b[K,\n'}
+[26.892051] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/na_spec.hpp:28\x1b[m\x1b[K,\n'}
+[26.892216] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/not.hpp:20\x1b[m\x1b[K,\n'}
+[26.892390] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/assert.hpp:17\x1b[m\x1b[K,\n'}
+[26.892526] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_traits.h:48\x1b[m\x1b[K,\n'}
+[26.892675] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_cloud.h:50\x1b[m\x1b[K,\n'}
+[26.892795] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/conversions.h:49\x1b[m\x1b[K,\n'}
+[26.892911] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/foxy/include/pcl_conversions/pcl_conversions.h:46\x1b[m\x1b[K,\n'}
+[26.893027] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:3\x1b[m\x1b[K,\n'}
+[26.893145] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.cpp:1\x1b[m\x1b[K:\n'}
+[26.893272] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:149:6:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing uint8_t = uint8_t\x1b[m\x1b[K\xe2\x80\x99 is deprecated: use std::uint8_t instead of pcl::uint8_t [\x1b[01;35m\x1b[K-Wdeprecated-declarations\x1b[m\x1b[K]\n'}
+[26.893432] (fast_lio) StderrLine: {'line': b'  149 |     (\x1b[01;35m\x1b[Kuint8_t\x1b[m\x1b[K, tag, tag)\n'}
+[26.893614] (fast_lio) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[26.893769] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/PCLPointField.h:10\x1b[m\x1b[K,\n'}
+[26.893899] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/conversions.h:46\x1b[m\x1b[K,\n'}
+[26.894052] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/foxy/include/pcl_conversions/pcl_conversions.h:46\x1b[m\x1b[K,\n'}
+[26.894174] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:3\x1b[m\x1b[K,\n'}
+[26.894294] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.cpp:1\x1b[m\x1b[K:\n'}
+[26.894433] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[26.894558] (fast_lio) StderrLine: {'line': b'   92 |   using \x1b[01;36m\x1b[Kuint8_t\x1b[m\x1b[K [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;\n'}
+[26.894686] (fast_lio) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[26.894801] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/preprocessor/tuple/elem.hpp:23\x1b[m\x1b[K,\n'}
+[26.894928] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/preprocessor/arithmetic/add.hpp:21\x1b[m\x1b[K,\n'}
+[26.895047] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/preprocessor/def_params_tail.hpp:66\x1b[m\x1b[K,\n'}
+[26.895163] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/na_spec.hpp:28\x1b[m\x1b[K,\n'}
+[26.895319] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/not.hpp:20\x1b[m\x1b[K,\n'}
+[26.895440] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/assert.hpp:17\x1b[m\x1b[K,\n'}
+[26.895608] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_traits.h:48\x1b[m\x1b[K,\n'}
+[26.895755] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_cloud.h:50\x1b[m\x1b[K,\n'}
+[26.895880] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/conversions.h:49\x1b[m\x1b[K,\n'}
+[26.896038] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/foxy/include/pcl_conversions/pcl_conversions.h:46\x1b[m\x1b[K,\n'}
+[26.896202] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:3\x1b[m\x1b[K,\n'}
+[26.896328] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.cpp:1\x1b[m\x1b[K:\n'}
+[26.896479] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:150:6:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing uint8_t = uint8_t\x1b[m\x1b[K\xe2\x80\x99 is deprecated: use std::uint8_t instead of pcl::uint8_t [\x1b[01;35m\x1b[K-Wdeprecated-declarations\x1b[m\x1b[K]\n'}
+[26.896609] (fast_lio) StderrLine: {'line': b'  150 |     (\x1b[01;35m\x1b[Kuint8_t\x1b[m\x1b[K, line, line)\n'}
+[26.896727] (fast_lio) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[26.896840] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/PCLPointField.h:10\x1b[m\x1b[K,\n'}
+[26.896952] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/conversions.h:46\x1b[m\x1b[K,\n'}
+[26.897092] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/foxy/include/pcl_conversions/pcl_conversions.h:46\x1b[m\x1b[K,\n'}
+[26.897225] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:3\x1b[m\x1b[K,\n'}
+[26.897344] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.cpp:1\x1b[m\x1b[K:\n'}
+[26.897471] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[26.897641] (fast_lio) StderrLine: {'line': b'   92 |   using \x1b[01;36m\x1b[Kuint8_t\x1b[m\x1b[K [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;\n'}
+[26.897796] (fast_lio) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[26.979157] (-) TimerEvent: {}
+[27.080049] (-) TimerEvent: {}
+[27.180708] (-) TimerEvent: {}
+[27.281326] (-) TimerEvent: {}
+[27.381984] (-) TimerEvent: {}
+[27.482638] (-) TimerEvent: {}
+[27.583305] (-) TimerEvent: {}
+[27.684013] (-) TimerEvent: {}
+[27.784659] (-) TimerEvent: {}
+[27.885313] (-) TimerEvent: {}
+[27.985955] (-) TimerEvent: {}
+[28.086600] (-) TimerEvent: {}
+[28.187293] (-) TimerEvent: {}
+[28.287975] (-) TimerEvent: {}
+[28.388646] (-) TimerEvent: {}
+[28.489257] (-) TimerEvent: {}
+[28.589969] (-) TimerEvent: {}
+[28.690611] (-) TimerEvent: {}
+[28.791343] (-) TimerEvent: {}
+[28.891997] (-) TimerEvent: {}
+[28.992633] (-) TimerEvent: {}
+[29.093275] (-) TimerEvent: {}
+[29.193966] (-) TimerEvent: {}
+[29.294620] (-) TimerEvent: {}
+[29.395367] (-) TimerEvent: {}
+[29.495985] (-) TimerEvent: {}
+[29.596621] (-) TimerEvent: {}
+[29.697271] (-) TimerEvent: {}
+[29.797904] (-) TimerEvent: {}
+[29.898540] (-) TimerEvent: {}
+[29.999165] (-) TimerEvent: {}
+[30.099793] (-) TimerEvent: {}
+[30.200387] (-) TimerEvent: {}
+[30.300989] (-) TimerEvent: {}
+[30.401606] (-) TimerEvent: {}
+[30.502223] (-) TimerEvent: {}
+[30.602845] (-) TimerEvent: {}
+[30.703509] (-) TimerEvent: {}
+[30.804152] (-) TimerEvent: {}
+[30.904796] (-) TimerEvent: {}
+[31.005460] (-) TimerEvent: {}
+[31.106110] (-) TimerEvent: {}
+[31.206747] (-) TimerEvent: {}
+[31.307362] (-) TimerEvent: {}
+[31.408038] (-) TimerEvent: {}
+[31.508706] (-) TimerEvent: {}
+[31.566809] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/preprocessor/tuple/elem.hpp:23\x1b[m\x1b[K,\n'}
+[31.567454] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/preprocessor/arithmetic/add.hpp:21\x1b[m\x1b[K,\n'}
+[31.567644] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/preprocessor/def_params_tail.hpp:66\x1b[m\x1b[K,\n'}
+[31.567793] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/na_spec.hpp:28\x1b[m\x1b[K,\n'}
+[31.567971] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/not.hpp:20\x1b[m\x1b[K,\n'}
+[31.568104] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/assert.hpp:17\x1b[m\x1b[K,\n'}
+[31.568232] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_traits.h:48\x1b[m\x1b[K,\n'}
+[31.568353] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/register_point_struct.h:56\x1b[m\x1b[K,\n'}
+[31.568472] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_types.h:44\x1b[m\x1b[K,\n'}
+[31.568587] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/include/common_lib.h:6\x1b[m\x1b[K,\n'}
+[31.568707] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/IMU_Processing.hpp:10\x1b[m\x1b[K,\n'}
+[31.568852] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/laserMapping.cpp:47\x1b[m\x1b[K:\n'}
+[31.568970] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:83:105:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing uint16_t = uint16_t\x1b[m\x1b[K\xe2\x80\x99 is deprecated: use std::uint16_t instead of pcl::uint16_t [\x1b[01;35m\x1b[K-Wdeprecated-declarations\x1b[m\x1b[K]\n'}
+[31.569102] (fast_lio) StderrLine: {'line': b'   83 |                                                                           intensity)(float, time, time)(\x1b[01;35m\x1b[Kuint16_t\x1b[m\x1b[K, ring,\n'}
+[31.569221] (fast_lio) StderrLine: {'line': b'      |                                                                                                         \x1b[01;35m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[31.569339] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_types.h:42\x1b[m\x1b[K,\n'}
+[31.569452] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/include/common_lib.h:6\x1b[m\x1b[K,\n'}
+[31.569565] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/IMU_Processing.hpp:10\x1b[m\x1b[K,\n'}
+[31.569679] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/laserMapping.cpp:47\x1b[m\x1b[K:\n'}
+[31.569791] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/pcl_macros.h:94:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[31.569914] (fast_lio) StderrLine: {'line': b'   94 |   using \x1b[01;36m\x1b[Kuint16_t\x1b[m\x1b[K [[deprecated("use std::uint16_t instead of pcl::uint16_t")]] = std::uint16_t;\n'}
+[31.570031] (fast_lio) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[31.601407] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/preprocessor/tuple/elem.hpp:23\x1b[m\x1b[K,\n'}
+[31.602207] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/preprocessor/arithmetic/add.hpp:21\x1b[m\x1b[K,\n'}
+[31.602389] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/preprocessor/def_params_tail.hpp:66\x1b[m\x1b[K,\n'}
+[31.602534] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/na_spec.hpp:28\x1b[m\x1b[K,\n'}
+[31.602669] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/not.hpp:20\x1b[m\x1b[K,\n'}
+[31.602799] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/assert.hpp:17\x1b[m\x1b[K,\n'}
+[31.602968] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_traits.h:48\x1b[m\x1b[K,\n'}
+[31.603094] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/register_point_struct.h:56\x1b[m\x1b[K,\n'}
+[31.603280] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_types.h:44\x1b[m\x1b[K,\n'}
+[31.603427] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/include/common_lib.h:6\x1b[m\x1b[K,\n'}
+[31.603553] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/IMU_Processing.hpp:10\x1b[m\x1b[K,\n'}
+[31.603690] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/laserMapping.cpp:47\x1b[m\x1b[K:\n'}
+[31.603814] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:140:6:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing uint8_t = uint8_t\x1b[m\x1b[K\xe2\x80\x99 is deprecated: use std::uint8_t instead of pcl::uint8_t [\x1b[01;35m\x1b[K-Wdeprecated-declarations\x1b[m\x1b[K]\n'}
+[31.603962] (fast_lio) StderrLine: {'line': b'  140 |     (\x1b[01;35m\x1b[Kuint8_t\x1b[m\x1b[K, tag, tag)\n'}
+[31.604082] (fast_lio) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[31.604196] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_types.h:42\x1b[m\x1b[K,\n'}
+[31.604311] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/include/common_lib.h:6\x1b[m\x1b[K,\n'}
+[31.604425] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/IMU_Processing.hpp:10\x1b[m\x1b[K,\n'}
+[31.604539] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/laserMapping.cpp:47\x1b[m\x1b[K:\n'}
+[31.604654] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[31.604772] (fast_lio) StderrLine: {'line': b'   92 |   using \x1b[01;36m\x1b[Kuint8_t\x1b[m\x1b[K [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;\n'}
+[31.604887] (fast_lio) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[31.605000] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/preprocessor/tuple/elem.hpp:23\x1b[m\x1b[K,\n'}
+[31.605116] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/preprocessor/arithmetic/add.hpp:21\x1b[m\x1b[K,\n'}
+[31.605230] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/preprocessor/def_params_tail.hpp:66\x1b[m\x1b[K,\n'}
+[31.605345] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/na_spec.hpp:28\x1b[m\x1b[K,\n'}
+[31.605459] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/not.hpp:20\x1b[m\x1b[K,\n'}
+[31.605571] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/assert.hpp:17\x1b[m\x1b[K,\n'}
+[31.605683] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_traits.h:48\x1b[m\x1b[K,\n'}
+[31.605797] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/register_point_struct.h:56\x1b[m\x1b[K,\n'}
+[31.605933] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_types.h:44\x1b[m\x1b[K,\n'}
+[31.606049] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/include/common_lib.h:6\x1b[m\x1b[K,\n'}
+[31.606180] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/IMU_Processing.hpp:10\x1b[m\x1b[K,\n'}
+[31.606293] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/laserMapping.cpp:47\x1b[m\x1b[K:\n'}
+[31.606402] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:141:6:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing uint8_t = uint8_t\x1b[m\x1b[K\xe2\x80\x99 is deprecated: use std::uint8_t instead of pcl::uint8_t [\x1b[01;35m\x1b[K-Wdeprecated-declarations\x1b[m\x1b[K]\n'}
+[31.606526] (fast_lio) StderrLine: {'line': b'  141 |     (\x1b[01;35m\x1b[Kuint8_t\x1b[m\x1b[K, line, line)\n'}
+[31.606644] (fast_lio) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[31.606756] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_types.h:42\x1b[m\x1b[K,\n'}
+[31.606870] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/include/common_lib.h:6\x1b[m\x1b[K,\n'}
+[31.606984] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/IMU_Processing.hpp:10\x1b[m\x1b[K,\n'}
+[31.607097] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/laserMapping.cpp:47\x1b[m\x1b[K:\n'}
+[31.607209] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[31.607634] (fast_lio) StderrLine: {'line': b'   92 |   using \x1b[01;36m\x1b[Kuint8_t\x1b[m\x1b[K [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;\n'}
+[31.607757] (fast_lio) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[31.608784] (-) TimerEvent: {}
+[31.615124] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/preprocessor/tuple/elem.hpp:23\x1b[m\x1b[K,\n'}
+[31.615747] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/preprocessor/arithmetic/add.hpp:21\x1b[m\x1b[K,\n'}
+[31.615915] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/preprocessor/def_params_tail.hpp:66\x1b[m\x1b[K,\n'}
+[31.616053] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/na_spec.hpp:28\x1b[m\x1b[K,\n'}
+[31.616184] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/not.hpp:20\x1b[m\x1b[K,\n'}
+[31.616351] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/assert.hpp:17\x1b[m\x1b[K,\n'}
+[31.616480] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_traits.h:48\x1b[m\x1b[K,\n'}
+[31.616602] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/register_point_struct.h:56\x1b[m\x1b[K,\n'}
+[31.616720] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_types.h:44\x1b[m\x1b[K,\n'}
+[31.616836] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/include/common_lib.h:6\x1b[m\x1b[K,\n'}
+[31.616955] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/IMU_Processing.hpp:10\x1b[m\x1b[K,\n'}
+[31.617071] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/laserMapping.cpp:47\x1b[m\x1b[K:\n'}
+[31.617210] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:149:6:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing uint8_t = uint8_t\x1b[m\x1b[K\xe2\x80\x99 is deprecated: use std::uint8_t instead of pcl::uint8_t [\x1b[01;35m\x1b[K-Wdeprecated-declarations\x1b[m\x1b[K]\n'}
+[31.617353] (fast_lio) StderrLine: {'line': b'  149 |     (\x1b[01;35m\x1b[Kuint8_t\x1b[m\x1b[K, tag, tag)\n'}
+[31.617471] (fast_lio) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[31.617589] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_types.h:42\x1b[m\x1b[K,\n'}
+[31.617703] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/include/common_lib.h:6\x1b[m\x1b[K,\n'}
+[31.617817] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/IMU_Processing.hpp:10\x1b[m\x1b[K,\n'}
+[31.617927] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/laserMapping.cpp:47\x1b[m\x1b[K:\n'}
+[31.618038] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[31.618149] (fast_lio) StderrLine: {'line': b'   92 |   using \x1b[01;36m\x1b[Kuint8_t\x1b[m\x1b[K [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;\n'}
+[31.618260] (fast_lio) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[31.618372] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/boost/preprocessor/tuple/elem.hpp:23\x1b[m\x1b[K,\n'}
+[31.618483] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/preprocessor/arithmetic/add.hpp:21\x1b[m\x1b[K,\n'}
+[31.618593] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/preprocessor/def_params_tail.hpp:66\x1b[m\x1b[K,\n'}
+[31.618702] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/aux_/na_spec.hpp:28\x1b[m\x1b[K,\n'}
+[31.618811] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/not.hpp:20\x1b[m\x1b[K,\n'}
+[31.618919] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/boost/mpl/assert.hpp:17\x1b[m\x1b[K,\n'}
+[31.619053] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_traits.h:48\x1b[m\x1b[K,\n'}
+[31.619165] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/register_point_struct.h:56\x1b[m\x1b[K,\n'}
+[31.619418] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_types.h:44\x1b[m\x1b[K,\n'}
+[31.619549] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/include/common_lib.h:6\x1b[m\x1b[K,\n'}
+[31.619842] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/IMU_Processing.hpp:10\x1b[m\x1b[K,\n'}
+[31.620025] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/laserMapping.cpp:47\x1b[m\x1b[K:\n'}
+[31.620153] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/preprocess.h:150:6:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing uint8_t = uint8_t\x1b[m\x1b[K\xe2\x80\x99 is deprecated: use std::uint8_t instead of pcl::uint8_t [\x1b[01;35m\x1b[K-Wdeprecated-declarations\x1b[m\x1b[K]\n'}
+[31.620285] (fast_lio) StderrLine: {'line': b'  150 |     (\x1b[01;35m\x1b[Kuint8_t\x1b[m\x1b[K, line, line)\n'}
+[31.620404] (fast_lio) StderrLine: {'line': b'      |      \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[31.620519] (fast_lio) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/point_types.h:42\x1b[m\x1b[K,\n'}
+[31.620656] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/include/common_lib.h:6\x1b[m\x1b[K,\n'}
+[31.620773] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/IMU_Processing.hpp:10\x1b[m\x1b[K,\n'}
+[31.620886] (fast_lio) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/src/laserMapping.cpp:47\x1b[m\x1b[K:\n'}
+[31.620998] (fast_lio) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/pcl-1.10/pcl/pcl_macros.h:92:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[31.621111] (fast_lio) StderrLine: {'line': b'   92 |   using \x1b[01;36m\x1b[Kuint8_t\x1b[m\x1b[K [[deprecated("use std::uint8_t instead of pcl::uint8_t")]] = std::uint8_t;\n'}
+[31.621238] (fast_lio) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[31.708970] (-) TimerEvent: {}
+[31.809611] (-) TimerEvent: {}
+[31.910267] (-) TimerEvent: {}
+[32.010933] (-) TimerEvent: {}
+[32.111951] (-) TimerEvent: {}
+[32.212652] (-) TimerEvent: {}
+[32.313280] (-) TimerEvent: {}
+[32.413913] (-) TimerEvent: {}
+[32.514556] (-) TimerEvent: {}
+[32.615244] (-) TimerEvent: {}
+[32.715900] (-) TimerEvent: {}
+[32.816549] (-) TimerEvent: {}
+[32.917227] (-) TimerEvent: {}
+[33.017845] (-) TimerEvent: {}
+[33.118448] (-) TimerEvent: {}
+[33.219089] (-) TimerEvent: {}
+[33.319759] (-) TimerEvent: {}
+[33.420393] (-) TimerEvent: {}
+[33.521018] (-) TimerEvent: {}
+[33.621676] (-) TimerEvent: {}
+[33.722348] (-) TimerEvent: {}
+[33.822990] (-) TimerEvent: {}
+[33.923695] (-) TimerEvent: {}
+[34.024381] (-) TimerEvent: {}
+[34.125031] (-) TimerEvent: {}
+[34.225674] (-) TimerEvent: {}
+[34.326321] (-) TimerEvent: {}
+[34.426961] (-) TimerEvent: {}
+[34.527692] (-) TimerEvent: {}
+[34.628355] (-) TimerEvent: {}
+[34.729008] (-) TimerEvent: {}
+[34.829655] (-) TimerEvent: {}
+[34.930271] (-) TimerEvent: {}
+[35.030914] (-) TimerEvent: {}
+[35.131655] (-) TimerEvent: {}
+[35.232295] (-) TimerEvent: {}
+[35.332910] (-) TimerEvent: {}
+[35.433522] (-) TimerEvent: {}
+[35.534166] (-) TimerEvent: {}
+[35.634825] (-) TimerEvent: {}
+[35.735514] (-) TimerEvent: {}
+[35.836196] (-) TimerEvent: {}
+[35.936857] (-) TimerEvent: {}
+[36.037472] (-) TimerEvent: {}
+[36.138114] (-) TimerEvent: {}
+[36.238764] (-) TimerEvent: {}
+[36.339538] (-) TimerEvent: {}
+[36.440200] (-) TimerEvent: {}
+[36.540832] (-) TimerEvent: {}
+[36.641469] (-) TimerEvent: {}
+[36.742106] (-) TimerEvent: {}
+[36.842753] (-) TimerEvent: {}
+[36.943443] (-) TimerEvent: {}
+[37.044094] (-) TimerEvent: {}
+[37.144708] (-) TimerEvent: {}
+[37.245287] (-) TimerEvent: {}
+[37.345897] (-) TimerEvent: {}
+[37.446501] (-) TimerEvent: {}
+[37.547095] (-) TimerEvent: {}
+[37.647713] (-) TimerEvent: {}
+[37.748327] (-) TimerEvent: {}
+[37.848960] (-) TimerEvent: {}
+[37.949576] (-) TimerEvent: {}
+[38.050206] (-) TimerEvent: {}
+[38.150849] (-) TimerEvent: {}
+[38.251488] (-) TimerEvent: {}
+[38.352104] (-) TimerEvent: {}
+[38.452725] (-) TimerEvent: {}
+[38.553338] (-) TimerEvent: {}
+[38.653965] (-) TimerEvent: {}
+[38.754616] (-) TimerEvent: {}
+[38.855422] (-) TimerEvent: {}
+[38.956101] (-) TimerEvent: {}
+[39.056785] (-) TimerEvent: {}
+[39.157416] (-) TimerEvent: {}
+[39.258113] (-) TimerEvent: {}
+[39.358778] (-) TimerEvent: {}
+[39.459409] (-) TimerEvent: {}
+[39.560021] (-) TimerEvent: {}
+[39.660626] (-) TimerEvent: {}
+[39.761231] (-) TimerEvent: {}
+[39.861866] (-) TimerEvent: {}
+[39.962485] (-) TimerEvent: {}
+[40.063087] (-) TimerEvent: {}
+[40.163898] (-) TimerEvent: {}
+[40.264544] (-) TimerEvent: {}
+[40.365190] (-) TimerEvent: {}
+[40.465838] (-) TimerEvent: {}
+[40.566533] (-) TimerEvent: {}
+[40.667125] (-) TimerEvent: {}
+[40.767833] (-) TimerEvent: {}
+[40.868549] (-) TimerEvent: {}
+[40.969141] (-) TimerEvent: {}
+[41.069728] (-) TimerEvent: {}
+[41.170338] (-) TimerEvent: {}
+[41.270956] (-) TimerEvent: {}
+[41.371629] (-) TimerEvent: {}
+[41.472365] (-) TimerEvent: {}
+[41.573025] (-) TimerEvent: {}
+[41.673662] (-) TimerEvent: {}
+[41.774328] (-) TimerEvent: {}
+[41.874924] (-) TimerEvent: {}
+[41.975558] (-) TimerEvent: {}
+[42.076189] (-) TimerEvent: {}
+[42.176815] (-) TimerEvent: {}
+[42.277451] (-) TimerEvent: {}
+[42.378103] (-) TimerEvent: {}
+[42.478743] (-) TimerEvent: {}
+[42.579466] (-) TimerEvent: {}
+[42.680147] (-) TimerEvent: {}
+[42.780789] (-) TimerEvent: {}
+[42.881409] (-) TimerEvent: {}
+[42.982041] (-) TimerEvent: {}
+[43.082692] (-) TimerEvent: {}
+[43.183461] (-) TimerEvent: {}
+[43.284096] (-) TimerEvent: {}
+[43.384799] (-) TimerEvent: {}
+[43.485455] (-) TimerEvent: {}
+[43.586116] (-) TimerEvent: {}
+[43.686761] (-) TimerEvent: {}
+[43.787501] (-) TimerEvent: {}
+[43.888109] (-) TimerEvent: {}
+[43.988752] (-) TimerEvent: {}
+[44.089395] (-) TimerEvent: {}
+[44.190028] (-) TimerEvent: {}
+[44.290699] (-) TimerEvent: {}
+[44.391345] (-) TimerEvent: {}
+[44.492059] (-) TimerEvent: {}
+[44.592688] (-) TimerEvent: {}
+[44.693326] (-) TimerEvent: {}
+[44.793991] (-) TimerEvent: {}
+[44.894627] (-) TimerEvent: {}
+[44.995362] (-) TimerEvent: {}
+[45.096014] (-) TimerEvent: {}
+[45.196786] (-) TimerEvent: {}
+[45.298410] (-) TimerEvent: {}
+[45.399037] (-) TimerEvent: {}
+[45.499701] (-) TimerEvent: {}
+[45.600349] (-) TimerEvent: {}
+[45.700978] (-) TimerEvent: {}
+[45.801846] (-) TimerEvent: {}
+[45.905032] (-) TimerEvent: {}
+[46.005720] (-) TimerEvent: {}
+[46.106347] (-) TimerEvent: {}
+[46.206970] (-) TimerEvent: {}
+[46.307677] (-) TimerEvent: {}
+[46.408350] (-) TimerEvent: {}
+[46.508975] (-) TimerEvent: {}
+[46.609615] (-) TimerEvent: {}
+[46.710246] (-) TimerEvent: {}
+[46.810862] (-) TimerEvent: {}
+[46.911697] (-) TimerEvent: {}
+[47.012376] (-) TimerEvent: {}
+[47.112989] (-) TimerEvent: {}
+[47.214721] (-) TimerEvent: {}
+[47.315454] (-) TimerEvent: {}
+[47.416105] (-) TimerEvent: {}
+[47.516748] (-) TimerEvent: {}
+[47.620012] (-) TimerEvent: {}
+[47.720609] (-) TimerEvent: {}
+[47.821198] (-) TimerEvent: {}
+[47.921810] (-) TimerEvent: {}
+[48.022443] (-) TimerEvent: {}
+[48.123050] (-) TimerEvent: {}
+[48.223881] (-) TimerEvent: {}
+[48.324559] (-) TimerEvent: {}
+[48.425330] (-) TimerEvent: {}
+[48.526222] (-) TimerEvent: {}
+[48.627237] (-) TimerEvent: {}
+[48.727903] (-) TimerEvent: {}
+[48.828846] (-) TimerEvent: {}
+[48.929531] (-) TimerEvent: {}
+[49.030195] (-) TimerEvent: {}
+[49.130831] (-) TimerEvent: {}
+[49.231501] (-) TimerEvent: {}
+[49.332104] (-) TimerEvent: {}
+[49.432718] (-) TimerEvent: {}
+[49.533336] (-) TimerEvent: {}
+[49.633956] (-) TimerEvent: {}
+[49.734555] (-) TimerEvent: {}
+[49.835156] (-) TimerEvent: {}
+[49.935766] (-) TimerEvent: {}
+[50.036374] (-) TimerEvent: {}
+[50.138191] (-) TimerEvent: {}
+[50.238812] (-) TimerEvent: {}
+[50.339743] (-) TimerEvent: {}
+[50.440556] (-) TimerEvent: {}
+[50.541168] (-) TimerEvent: {}
+[50.641786] (-) TimerEvent: {}
+[50.742565] (-) TimerEvent: {}
+[50.843192] (-) TimerEvent: {}
+[50.943895] (-) TimerEvent: {}
+[51.044561] (-) TimerEvent: {}
+[51.145183] (-) TimerEvent: {}
+[51.245809] (-) TimerEvent: {}
+[51.346491] (-) TimerEvent: {}
+[51.447099] (-) TimerEvent: {}
+[51.547937] (-) TimerEvent: {}
+[51.648593] (-) TimerEvent: {}
+[51.749267] (-) TimerEvent: {}
+[51.849941] (-) TimerEvent: {}
+[51.950627] (-) TimerEvent: {}
+[52.051397] (-) TimerEvent: {}
+[52.152030] (-) TimerEvent: {}
+[52.252660] (-) TimerEvent: {}
+[52.353295] (-) TimerEvent: {}
+[52.453906] (-) TimerEvent: {}
+[52.554504] (-) TimerEvent: {}
+[52.655128] (-) TimerEvent: {}
+[52.755790] (-) TimerEvent: {}
+[52.856419] (-) TimerEvent: {}
+[52.957057] (-) TimerEvent: {}
+[53.057676] (-) TimerEvent: {}
+[53.158281] (-) TimerEvent: {}
+[53.258887] (-) TimerEvent: {}
+[53.359574] (-) TimerEvent: {}
+[53.460279] (-) TimerEvent: {}
+[53.560908] (-) TimerEvent: {}
+[53.661545] (-) TimerEvent: {}
+[53.762156] (-) TimerEvent: {}
+[53.862755] (-) TimerEvent: {}
+[53.963358] (-) TimerEvent: {}
+[54.063991] (-) TimerEvent: {}
+[54.164625] (-) TimerEvent: {}
+[54.265262] (-) TimerEvent: {}
+[54.365904] (-) TimerEvent: {}
+[54.466555] (-) TimerEvent: {}
+[54.567177] (-) TimerEvent: {}
+[54.667814] (-) TimerEvent: {}
+[54.768467] (-) TimerEvent: {}
+[54.869275] (-) TimerEvent: {}
+[54.969870] (-) TimerEvent: {}
+[55.070483] (-) TimerEvent: {}
+[55.171110] (-) TimerEvent: {}
+[55.271745] (-) TimerEvent: {}
+[55.372328] (-) TimerEvent: {}
+[55.472950] (-) TimerEvent: {}
+[55.573597] (-) TimerEvent: {}
+[55.674226] (-) TimerEvent: {}
+[55.774832] (-) TimerEvent: {}
+[55.875476] (-) TimerEvent: {}
+[55.976198] (-) TimerEvent: {}
+[56.077009] (-) TimerEvent: {}
+[56.177608] (-) TimerEvent: {}
+[56.278269] (-) TimerEvent: {}
+[56.378899] (-) TimerEvent: {}
+[56.479968] (-) TimerEvent: {}
+[56.580592] (-) TimerEvent: {}
+[56.681208] (-) TimerEvent: {}
+[56.781844] (-) TimerEvent: {}
+[56.882464] (-) TimerEvent: {}
+[56.983092] (-) TimerEvent: {}
+[57.083770] (-) TimerEvent: {}
+[57.184446] (-) TimerEvent: {}
+[57.285381] (-) TimerEvent: {}
+[57.386392] (-) TimerEvent: {}
+[57.487075] (-) TimerEvent: {}
+[57.588210] (-) TimerEvent: {}
+[57.688833] (-) TimerEvent: {}
+[57.789430] (-) TimerEvent: {}
+[57.890050] (-) TimerEvent: {}
+[57.990697] (-) TimerEvent: {}
+[58.095364] (-) TimerEvent: {}
+[58.195998] (-) TimerEvent: {}
+[58.296648] (-) TimerEvent: {}
+[58.397262] (-) TimerEvent: {}
+[58.497891] (-) TimerEvent: {}
+[58.598548] (-) TimerEvent: {}
+[58.699154] (-) TimerEvent: {}
+[58.799843] (-) TimerEvent: {}
+[58.900515] (-) TimerEvent: {}
+[59.001130] (-) TimerEvent: {}
+[59.101770] (-) TimerEvent: {}
+[59.202380] (-) TimerEvent: {}
+[59.302976] (-) TimerEvent: {}
+[59.403632] (-) TimerEvent: {}
+[59.504378] (-) TimerEvent: {}
+[59.604981] (-) TimerEvent: {}
+[59.705754] (-) TimerEvent: {}
+[59.806404] (-) TimerEvent: {}
+[59.907063] (-) TimerEvent: {}
+[60.007715] (-) TimerEvent: {}
+[60.108371] (-) TimerEvent: {}
+[60.209071] (-) TimerEvent: {}
+[60.309731] (-) TimerEvent: {}
+[60.410399] (-) TimerEvent: {}
+[60.511028] (-) TimerEvent: {}
+[60.611645] (-) TimerEvent: {}
+[60.712236] (-) TimerEvent: {}
+[60.812836] (-) TimerEvent: {}
+[60.913446] (-) TimerEvent: {}
+[61.014049] (-) TimerEvent: {}
+[61.114666] (-) TimerEvent: {}
+[61.215404] (-) TimerEvent: {}
+[61.316003] (-) TimerEvent: {}
+[61.416612] (-) TimerEvent: {}
+[61.517219] (-) TimerEvent: {}
+[61.617801] (-) TimerEvent: {}
+[61.718393] (-) TimerEvent: {}
+[61.818993] (-) TimerEvent: {}
+[61.919605] (-) TimerEvent: {}
+[62.020223] (-) TimerEvent: {}
+[62.120849] (-) TimerEvent: {}
+[62.221443] (-) TimerEvent: {}
+[62.322041] (-) TimerEvent: {}
+[62.422639] (-) TimerEvent: {}
+[62.523334] (-) TimerEvent: {}
+[62.623968] (-) TimerEvent: {}
+[62.724580] (-) TimerEvent: {}
+[62.825184] (-) TimerEvent: {}
+[62.925787] (-) TimerEvent: {}
+[63.026596] (-) TimerEvent: {}
+[63.127754] (-) TimerEvent: {}
+[63.228435] (-) TimerEvent: {}
+[63.329075] (-) TimerEvent: {}
+[63.429753] (-) TimerEvent: {}
+[63.530343] (-) TimerEvent: {}
+[63.630950] (-) TimerEvent: {}
+[63.731571] (-) TimerEvent: {}
+[63.832178] (-) TimerEvent: {}
+[63.932778] (-) TimerEvent: {}
+[64.033437] (-) TimerEvent: {}
+[64.134129] (-) TimerEvent: {}
+[64.234769] (-) TimerEvent: {}
+[64.335462] (-) TimerEvent: {}
+[64.436087] (-) TimerEvent: {}
+[64.536707] (-) TimerEvent: {}
+[64.637340] (-) TimerEvent: {}
+[64.737942] (-) TimerEvent: {}
+[64.838553] (-) TimerEvent: {}
+[64.939188] (-) TimerEvent: {}
+[65.039852] (-) TimerEvent: {}
+[65.140506] (-) TimerEvent: {}
+[65.241120] (-) TimerEvent: {}
+[65.341856] (-) TimerEvent: {}
+[65.442481] (-) TimerEvent: {}
+[65.543089] (-) TimerEvent: {}
+[65.643799] (-) TimerEvent: {}
+[65.744439] (-) TimerEvent: {}
+[65.845050] (-) TimerEvent: {}
+[65.945645] (-) TimerEvent: {}
+[66.046330] (-) TimerEvent: {}
+[66.146955] (-) TimerEvent: {}
+[66.247666] (-) TimerEvent: {}
+[66.348268] (-) TimerEvent: {}
+[66.448871] (-) TimerEvent: {}
+[66.549484] (-) TimerEvent: {}
+[66.650092] (-) TimerEvent: {}
+[66.750719] (-) TimerEvent: {}
+[66.851366] (-) TimerEvent: {}
+[66.952006] (-) TimerEvent: {}
+[67.052777] (-) TimerEvent: {}
+[67.153385] (-) TimerEvent: {}
+[67.253990] (-) TimerEvent: {}
+[67.354580] (-) TimerEvent: {}
+[67.455186] (-) TimerEvent: {}
+[67.556132] (-) TimerEvent: {}
+[67.656749] (-) TimerEvent: {}
+[67.757399] (-) TimerEvent: {}
+[67.858077] (-) TimerEvent: {}
+[67.959002] (-) TimerEvent: {}
+[68.059807] (-) TimerEvent: {}
+[68.160514] (-) TimerEvent: {}
+[68.261135] (-) TimerEvent: {}
+[68.361747] (-) TimerEvent: {}
+[68.462386] (-) TimerEvent: {}
+[68.562998] (-) TimerEvent: {}
+[68.663674] (-) TimerEvent: {}
+[68.764327] (-) TimerEvent: {}
+[68.864936] (-) TimerEvent: {}
+[68.965525] (-) TimerEvent: {}
+[69.066129] (-) TimerEvent: {}
+[69.166750] (-) TimerEvent: {}
+[69.267414] (-) TimerEvent: {}
+[69.368096] (-) TimerEvent: {}
+[69.468726] (-) TimerEvent: {}
+[69.569371] (-) TimerEvent: {}
+[69.669999] (-) TimerEvent: {}
+[69.770618] (-) TimerEvent: {}
+[69.871255] (-) TimerEvent: {}
+[69.971879] (-) TimerEvent: {}
+[70.072534] (-) TimerEvent: {}
+[70.173151] (-) TimerEvent: {}
+[70.273778] (-) TimerEvent: {}
+[70.374395] (-) TimerEvent: {}
+[70.474995] (-) TimerEvent: {}
+[70.575629] (-) TimerEvent: {}
+[70.676281] (-) TimerEvent: {}
+[70.776891] (-) TimerEvent: {}
+[70.877691] (-) TimerEvent: {}
+[70.978316] (-) TimerEvent: {}
+[71.078927] (-) TimerEvent: {}
+[71.179567] (-) TimerEvent: {}
+[71.281325] (-) TimerEvent: {}
+[71.381982] (-) TimerEvent: {}
+[71.482582] (-) TimerEvent: {}
+[71.583279] (-) TimerEvent: {}
+[71.683993] (-) TimerEvent: {}
+[71.784626] (-) TimerEvent: {}
+[71.885291] (-) TimerEvent: {}
+[71.985959] (-) TimerEvent: {}
+[72.086621] (-) TimerEvent: {}
+[72.187348] (-) TimerEvent: {}
+[72.288008] (-) TimerEvent: {}
+[72.388606] (-) TimerEvent: {}
+[72.489212] (-) TimerEvent: {}
+[72.589812] (-) TimerEvent: {}
+[72.690421] (-) TimerEvent: {}
+[72.791063] (-) TimerEvent: {}
+[72.891691] (-) TimerEvent: {}
+[72.992498] (-) TimerEvent: {}
+[73.093139] (-) TimerEvent: {}
+[73.193743] (-) TimerEvent: {}
+[73.294355] (-) TimerEvent: {}
+[73.394963] (-) TimerEvent: {}
+[73.495695] (-) TimerEvent: {}
+[73.596348] (-) TimerEvent: {}
+[73.696995] (-) TimerEvent: {}
+[73.797750] (-) TimerEvent: {}
+[73.898417] (-) TimerEvent: {}
+[73.999054] (-) TimerEvent: {}
+[74.099694] (-) TimerEvent: {}
+[74.200341] (-) TimerEvent: {}
+[74.300958] (-) TimerEvent: {}
+[74.401842] (-) TimerEvent: {}
+[74.502481] (-) TimerEvent: {}
+[74.603139] (-) TimerEvent: {}
+[74.704051] (-) TimerEvent: {}
+[74.805045] (-) TimerEvent: {}
+[74.905670] (-) TimerEvent: {}
+[75.006295] (-) TimerEvent: {}
+[75.106917] (-) TimerEvent: {}
+[75.207601] (-) TimerEvent: {}
+[75.308224] (-) TimerEvent: {}
+[75.408839] (-) TimerEvent: {}
+[75.509426] (-) TimerEvent: {}
+[75.610035] (-) TimerEvent: {}
+[75.710645] (-) TimerEvent: {}
+[75.811266] (-) TimerEvent: {}
+[75.911888] (-) TimerEvent: {}
+[76.012503] (-) TimerEvent: {}
+[76.113111] (-) TimerEvent: {}
+[76.213710] (-) TimerEvent: {}
+[76.314317] (-) TimerEvent: {}
+[76.414925] (-) TimerEvent: {}
+[76.515639] (-) TimerEvent: {}
+[76.616265] (-) TimerEvent: {}
+[76.716888] (-) TimerEvent: {}
+[76.817552] (-) TimerEvent: {}
+[76.918153] (-) TimerEvent: {}
+[77.018762] (-) TimerEvent: {}
+[77.119349] (-) TimerEvent: {}
+[77.219952] (-) TimerEvent: {}
+[77.320562] (-) TimerEvent: {}
+[77.421173] (-) TimerEvent: {}
+[77.521853] (-) TimerEvent: {}
+[77.622523] (-) TimerEvent: {}
+[77.723354] (-) TimerEvent: {}
+[77.823942] (-) TimerEvent: {}
+[77.924558] (-) TimerEvent: {}
+[78.025193] (-) TimerEvent: {}
+[78.125800] (-) TimerEvent: {}
+[78.226422] (-) TimerEvent: {}
+[78.327038] (-) TimerEvent: {}
+[78.427790] (-) TimerEvent: {}
+[78.528448] (-) TimerEvent: {}
+[78.629049] (-) TimerEvent: {}
+[78.729646] (-) TimerEvent: {}
+[78.830243] (-) TimerEvent: {}
+[78.930861] (-) TimerEvent: {}
+[79.031695] (-) TimerEvent: {}
+[79.132337] (-) TimerEvent: {}
+[79.232973] (-) TimerEvent: {}
+[79.333867] (-) TimerEvent: {}
+[79.434499] (-) TimerEvent: {}
+[79.535157] (-) TimerEvent: {}
+[79.635843] (-) TimerEvent: {}
+[79.736799] (-) TimerEvent: {}
+[79.837423] (-) TimerEvent: {}
+[79.938022] (-) TimerEvent: {}
+[80.038640] (-) TimerEvent: {}
+[80.139309] (-) TimerEvent: {}
+[80.239905] (-) TimerEvent: {}
+[80.340544] (-) TimerEvent: {}
+[80.441282] (-) TimerEvent: {}
+[80.541941] (-) TimerEvent: {}
+[80.642570] (-) TimerEvent: {}
+[80.743170] (-) TimerEvent: {}
+[80.843874] (-) TimerEvent: {}
+[80.944495] (-) TimerEvent: {}
+[81.045124] (-) TimerEvent: {}
+[81.145715] (-) TimerEvent: {}
+[81.246326] (-) TimerEvent: {}
+[81.346929] (-) TimerEvent: {}
+[81.447601] (-) TimerEvent: {}
+[81.548209] (-) TimerEvent: {}
+[81.648825] (-) TimerEvent: {}
+[81.749420] (-) TimerEvent: {}
+[81.850027] (-) TimerEvent: {}
+[81.950641] (-) TimerEvent: {}
+[82.051287] (-) TimerEvent: {}
+[82.151947] (-) TimerEvent: {}
+[82.252718] (-) TimerEvent: {}
+[82.353547] (-) TimerEvent: {}
+[82.454349] (-) TimerEvent: {}
+[82.555156] (-) TimerEvent: {}
+[82.655989] (-) TimerEvent: {}
+[82.756804] (-) TimerEvent: {}
+[82.857609] (-) TimerEvent: {}
+[82.958420] (-) TimerEvent: {}
+[83.059250] (-) TimerEvent: {}
+[83.160307] (-) TimerEvent: {}
+[83.261115] (-) TimerEvent: {}
+[83.361946] (-) TimerEvent: {}
+[83.462739] (-) TimerEvent: {}
+[83.563555] (-) TimerEvent: {}
+[83.664366] (-) TimerEvent: {}
+[83.765083] (-) TimerEvent: {}
+[83.865857] (-) TimerEvent: {}
+[83.966667] (-) TimerEvent: {}
+[84.067493] (-) TimerEvent: {}
+[84.168295] (-) TimerEvent: {}
+[84.269100] (-) TimerEvent: {}
+[84.369891] (-) TimerEvent: {}
+[84.470694] (-) TimerEvent: {}
+[84.571574] (-) TimerEvent: {}
+[84.672376] (-) TimerEvent: {}
+[84.773088] (-) TimerEvent: {}
+[84.873777] (-) TimerEvent: {}
+[84.974449] (-) TimerEvent: {}
+[85.075137] (-) TimerEvent: {}
+[85.175851] (-) TimerEvent: {}
+[85.276536] (-) TimerEvent: {}
+[85.377248] (-) TimerEvent: {}
+[85.477946] (-) TimerEvent: {}
+[85.578638] (-) TimerEvent: {}
+[85.679364] (-) TimerEvent: {}
+[85.780178] (-) TimerEvent: {}
+[85.881004] (-) TimerEvent: {}
+[85.981836] (-) TimerEvent: {}
+[86.082635] (-) TimerEvent: {}
+[86.183463] (-) TimerEvent: {}
+[86.284266] (-) TimerEvent: {}
+[86.385046] (-) TimerEvent: {}
+[86.485857] (-) TimerEvent: {}
+[86.586668] (-) TimerEvent: {}
+[86.687498] (-) TimerEvent: {}
+[86.788303] (-) TimerEvent: {}
+[86.889121] (-) TimerEvent: {}
+[86.989908] (-) TimerEvent: {}
+[87.090685] (-) TimerEvent: {}
+[87.191501] (-) TimerEvent: {}
+[87.292302] (-) TimerEvent: {}
+[87.393097] (-) TimerEvent: {}
+[87.493893] (-) TimerEvent: {}
+[87.594710] (-) TimerEvent: {}
+[87.695564] (-) TimerEvent: {}
+[87.796380] (-) TimerEvent: {}
+[87.897188] (-) TimerEvent: {}
+[87.997968] (-) TimerEvent: {}
+[88.098787] (-) TimerEvent: {}
+[88.199633] (-) TimerEvent: {}
+[88.300438] (-) TimerEvent: {}
+[88.401227] (-) TimerEvent: {}
+[88.502023] (-) TimerEvent: {}
+[88.602828] (-) TimerEvent: {}
+[88.703725] (-) TimerEvent: {}
+[88.804517] (-) TimerEvent: {}
+[88.905292] (-) TimerEvent: {}
+[89.006012] (-) TimerEvent: {}
+[89.106694] (-) TimerEvent: {}
+[89.207373] (-) TimerEvent: {}
+[89.308042] (-) TimerEvent: {}
+[89.408688] (-) TimerEvent: {}
+[89.509353] (-) TimerEvent: {}
+[89.610004] (-) TimerEvent: {}
+[89.710664] (-) TimerEvent: {}
+[89.811341] (-) TimerEvent: {}
+[89.912011] (-) TimerEvent: {}
+[90.012668] (-) TimerEvent: {}
+[90.113326] (-) TimerEvent: {}
+[90.214129] (-) TimerEvent: {}
+[90.314963] (-) TimerEvent: {}
+[90.415800] (-) TimerEvent: {}
+[90.516592] (-) TimerEvent: {}
+[90.617386] (-) TimerEvent: {}
+[90.718197] (-) TimerEvent: {}
+[90.818989] (-) TimerEvent: {}
+[90.919820] (-) TimerEvent: {}
+[91.020602] (-) TimerEvent: {}
+[91.121410] (-) TimerEvent: {}
+[91.222187] (-) TimerEvent: {}
+[91.322980] (-) TimerEvent: {}
+[91.423810] (-) TimerEvent: {}
+[91.524615] (-) TimerEvent: {}
+[91.625432] (-) TimerEvent: {}
+[91.726241] (-) TimerEvent: {}
+[91.827043] (-) TimerEvent: {}
+[91.927870] (-) TimerEvent: {}
+[92.028655] (-) TimerEvent: {}
+[92.129461] (-) TimerEvent: {}
+[92.230119] (-) TimerEvent: {}
+[92.330802] (-) TimerEvent: {}
+[92.431585] (-) TimerEvent: {}
+[92.532293] (-) TimerEvent: {}
+[92.633009] (-) TimerEvent: {}
+[92.733735] (-) TimerEvent: {}
+[92.834407] (-) TimerEvent: {}
+[92.935061] (-) TimerEvent: {}
+[93.035727] (-) TimerEvent: {}
+[93.136389] (-) TimerEvent: {}
+[93.237056] (-) TimerEvent: {}
+[93.337724] (-) TimerEvent: {}
+[93.438396] (-) TimerEvent: {}
+[93.539082] (-) TimerEvent: {}
+[93.639964] (-) TimerEvent: {}
+[93.740821] (-) TimerEvent: {}
+[93.841646] (-) TimerEvent: {}
+[93.942454] (-) TimerEvent: {}
+[94.043311] (-) TimerEvent: {}
+[94.144023] (-) TimerEvent: {}
+[94.244697] (-) TimerEvent: {}
+[94.345463] (-) TimerEvent: {}
+[94.446186] (-) TimerEvent: {}
+[94.546904] (-) TimerEvent: {}
+[94.647629] (-) TimerEvent: {}
+[94.748370] (-) TimerEvent: {}
+[94.849094] (-) TimerEvent: {}
+[94.949794] (-) TimerEvent: {}
+[95.050481] (-) TimerEvent: {}
+[95.151190] (-) TimerEvent: {}
+[95.251944] (-) TimerEvent: {}
+[95.352616] (-) TimerEvent: {}
+[95.453355] (-) TimerEvent: {}
+[95.554053] (-) TimerEvent: {}
+[95.654749] (-) TimerEvent: {}
+[95.755482] (-) TimerEvent: {}
+[95.856169] (-) TimerEvent: {}
+[95.956845] (-) TimerEvent: {}
+[96.057520] (-) TimerEvent: {}
+[96.158196] (-) TimerEvent: {}
+[96.258878] (-) TimerEvent: {}
+[96.359548] (-) TimerEvent: {}
+[96.460194] (-) TimerEvent: {}
+[96.560860] (-) TimerEvent: {}
+[96.661535] (-) TimerEvent: {}
+[96.762217] (-) TimerEvent: {}
+[96.862890] (-) TimerEvent: {}
+[96.963575] (-) TimerEvent: {}
+[97.064238] (-) TimerEvent: {}
+[97.164921] (-) TimerEvent: {}
+[97.265607] (-) TimerEvent: {}
+[97.366266] (-) TimerEvent: {}
+[97.466925] (-) TimerEvent: {}
+[97.567629] (-) TimerEvent: {}
+[97.668307] (-) TimerEvent: {}
+[97.769001] (-) TimerEvent: {}
+[97.869696] (-) TimerEvent: {}
+[97.970365] (-) TimerEvent: {}
+[98.071061] (-) TimerEvent: {}
+[98.171913] (-) TimerEvent: {}
+[98.272720] (-) TimerEvent: {}
+[98.373501] (-) TimerEvent: {}
+[98.474274] (-) TimerEvent: {}
+[98.575061] (-) TimerEvent: {}
+[98.675884] (-) TimerEvent: {}
+[98.776734] (-) TimerEvent: {}
+[98.877541] (-) TimerEvent: {}
+[98.978351] (-) TimerEvent: {}
+[99.079157] (-) TimerEvent: {}
+[99.180001] (-) TimerEvent: {}
+[99.280805] (-) TimerEvent: {}
+[99.381583] (-) TimerEvent: {}
+[99.482273] (-) TimerEvent: {}
+[99.583016] (-) TimerEvent: {}
+[99.683796] (-) TimerEvent: {}
+[99.784463] (-) TimerEvent: {}
+[99.885256] (-) TimerEvent: {}
+[99.985955] (-) TimerEvent: {}
+[100.086726] (-) TimerEvent: {}
+[100.187466] (-) TimerEvent: {}
+[100.288164] (-) TimerEvent: {}
+[100.388854] (-) TimerEvent: {}
+[100.489587] (-) TimerEvent: {}
+[100.590251] (-) TimerEvent: {}
+[100.690971] (-) TimerEvent: {}
+[100.791742] (-) TimerEvent: {}
+[100.892423] (-) TimerEvent: {}
+[100.993177] (-) TimerEvent: {}
+[101.093844] (-) TimerEvent: {}
+[101.194532] (-) TimerEvent: {}
+[101.295232] (-) TimerEvent: {}
+[101.395910] (-) TimerEvent: {}
+[101.496581] (-) TimerEvent: {}
+[101.597252] (-) TimerEvent: {}
+[101.697915] (-) TimerEvent: {}
+[101.798583] (-) TimerEvent: {}
+[101.899315] (-) TimerEvent: {}
+[102.000121] (-) TimerEvent: {}
+[102.100923] (-) TimerEvent: {}
+[102.201721] (-) TimerEvent: {}
+[102.302530] (-) TimerEvent: {}
+[102.403363] (-) TimerEvent: {}
+[102.504162] (-) TimerEvent: {}
+[102.604952] (-) TimerEvent: {}
+[102.705746] (-) TimerEvent: {}
+[102.806531] (-) TimerEvent: {}
+[102.907322] (-) TimerEvent: {}
+[103.008073] (-) TimerEvent: {}
+[103.108775] (-) TimerEvent: {}
+[103.209473] (-) TimerEvent: {}
+[103.310192] (-) TimerEvent: {}
+[103.410905] (-) TimerEvent: {}
+[103.511690] (-) TimerEvent: {}
+[103.612417] (-) TimerEvent: {}
+[103.713289] (-) TimerEvent: {}
+[103.814045] (-) TimerEvent: {}
+[103.914773] (-) TimerEvent: {}
+[104.015547] (-) TimerEvent: {}
+[104.116275] (-) TimerEvent: {}
+[104.217016] (-) TimerEvent: {}
+[104.317761] (-) TimerEvent: {}
+[104.418419] (-) TimerEvent: {}
+[104.519181] (-) TimerEvent: {}
+[104.619860] (-) TimerEvent: {}
+[104.720515] (-) TimerEvent: {}
+[104.821272] (-) TimerEvent: {}
+[104.921990] (-) TimerEvent: {}
+[105.022661] (-) TimerEvent: {}
+[105.123375] (-) TimerEvent: {}
+[105.224046] (-) TimerEvent: {}
+[105.324748] (-) TimerEvent: {}
+[105.425426] (-) TimerEvent: {}
+[105.526098] (-) TimerEvent: {}
+[105.626811] (-) TimerEvent: {}
+[105.727640] (-) TimerEvent: {}
+[105.828437] (-) TimerEvent: {}
+[105.929240] (-) TimerEvent: {}
+[106.030034] (-) TimerEvent: {}
+[106.130842] (-) TimerEvent: {}
+[106.231687] (-) TimerEvent: {}
+[106.332475] (-) TimerEvent: {}
+[106.433280] (-) TimerEvent: {}
+[106.534081] (-) TimerEvent: {}
+[106.634859] (-) TimerEvent: {}
+[106.735654] (-) TimerEvent: {}
+[106.836453] (-) TimerEvent: {}
+[106.937255] (-) TimerEvent: {}
+[107.038070] (-) TimerEvent: {}
+[107.138879] (-) TimerEvent: {}
+[107.239708] (-) TimerEvent: {}
+[107.340501] (-) TimerEvent: {}
+[107.441304] (-) TimerEvent: {}
+[107.542102] (-) TimerEvent: {}
+[107.642946] (-) TimerEvent: {}
+[107.743714] (-) TimerEvent: {}
+[107.844455] (-) TimerEvent: {}
+[107.945198] (-) TimerEvent: {}
+[108.045916] (-) TimerEvent: {}
+[108.146601] (-) TimerEvent: {}
+[108.247370] (-) TimerEvent: {}
+[108.348080] (-) TimerEvent: {}
+[108.448829] (-) TimerEvent: {}
+[108.549531] (-) TimerEvent: {}
+[108.650271] (-) TimerEvent: {}
+[108.750988] (-) TimerEvent: {}
+[108.851771] (-) TimerEvent: {}
+[108.952452] (-) TimerEvent: {}
+[109.053209] (-) TimerEvent: {}
+[109.153915] (-) TimerEvent: {}
+[109.254616] (-) TimerEvent: {}
+[109.355354] (-) TimerEvent: {}
+[109.456107] (-) TimerEvent: {}
+[109.556952] (-) TimerEvent: {}
+[109.657617] (-) TimerEvent: {}
+[109.758279] (-) TimerEvent: {}
+[109.858938] (-) TimerEvent: {}
+[109.959629] (-) TimerEvent: {}
+[110.060293] (-) TimerEvent: {}
+[110.160956] (-) TimerEvent: {}
+[110.261622] (-) TimerEvent: {}
+[110.362280] (-) TimerEvent: {}
+[110.462962] (-) TimerEvent: {}
+[110.563682] (-) TimerEvent: {}
+[110.664481] (-) TimerEvent: {}
+[110.765257] (-) TimerEvent: {}
+[110.866049] (-) TimerEvent: {}
+[110.966841] (-) TimerEvent: {}
+[111.067660] (-) TimerEvent: {}
+[111.168452] (-) TimerEvent: {}
+[111.269245] (-) TimerEvent: {}
+[111.370017] (-) TimerEvent: {}
+[111.470780] (-) TimerEvent: {}
+[111.571584] (-) TimerEvent: {}
+[111.672379] (-) TimerEvent: {}
+[111.773188] (-) TimerEvent: {}
+[111.873981] (-) TimerEvent: {}
+[111.974734] (-) TimerEvent: {}
+[112.075522] (-) TimerEvent: {}
+[112.176256] (-) TimerEvent: {}
+[112.277010] (-) TimerEvent: {}
+[112.377673] (-) TimerEvent: {}
+[112.478339] (-) TimerEvent: {}
+[112.579024] (-) TimerEvent: {}
+[112.679722] (-) TimerEvent: {}
+[112.780390] (-) TimerEvent: {}
+[112.881078] (-) TimerEvent: {}
+[112.981730] (-) TimerEvent: {}
+[113.082389] (-) TimerEvent: {}
+[113.183046] (-) TimerEvent: {}
+[113.283720] (-) TimerEvent: {}
+[113.384372] (-) TimerEvent: {}
+[113.485018] (-) TimerEvent: {}
+[113.585690] (-) TimerEvent: {}
+[113.686365] (-) TimerEvent: {}
+[113.787025] (-) TimerEvent: {}
+[113.887709] (-) TimerEvent: {}
+[113.988368] (-) TimerEvent: {}
+[114.089020] (-) TimerEvent: {}
+[114.189709] (-) TimerEvent: {}
+[114.290509] (-) TimerEvent: {}
+[114.391333] (-) TimerEvent: {}
+[114.492114] (-) TimerEvent: {}
+[114.592927] (-) TimerEvent: {}
+[114.693725] (-) TimerEvent: {}
+[114.794533] (-) TimerEvent: {}
+[114.895392] (-) TimerEvent: {}
+[114.996153] (-) TimerEvent: {}
+[115.096929] (-) TimerEvent: {}
+[115.197718] (-) TimerEvent: {}
+[115.298515] (-) TimerEvent: {}
+[115.399322] (-) TimerEvent: {}
+[115.500078] (-) TimerEvent: {}
+[115.600865] (-) TimerEvent: {}
+[115.701657] (-) TimerEvent: {}
+[115.802462] (-) TimerEvent: {}
+[115.903306] (-) TimerEvent: {}
+[116.004110] (-) TimerEvent: {}
+[116.104921] (-) TimerEvent: {}
+[116.205724] (-) TimerEvent: {}
+[116.306497] (-) TimerEvent: {}
+[116.407267] (-) TimerEvent: {}
+[116.508017] (-) TimerEvent: {}
+[116.608823] (-) TimerEvent: {}
+[116.709636] (-) TimerEvent: {}
+[116.810418] (-) TimerEvent: {}
+[116.911245] (-) TimerEvent: {}
+[117.012011] (-) TimerEvent: {}
+[117.112780] (-) TimerEvent: {}
+[117.213585] (-) TimerEvent: {}
+[117.314248] (-) TimerEvent: {}
+[117.414920] (-) TimerEvent: {}
+[117.515602] (-) TimerEvent: {}
+[117.616279] (-) TimerEvent: {}
+[117.716989] (-) TimerEvent: {}
+[117.817698] (-) TimerEvent: {}
+[117.918512] (-) TimerEvent: {}
+[118.019312] (-) TimerEvent: {}
+[118.120091] (-) TimerEvent: {}
+[118.220896] (-) TimerEvent: {}
+[118.321666] (-) TimerEvent: {}
+[118.422362] (-) TimerEvent: {}
+[118.523098] (-) TimerEvent: {}
+[118.623846] (-) TimerEvent: {}
+[118.724537] (-) TimerEvent: {}
+[118.825237] (-) TimerEvent: {}
+[118.925965] (-) TimerEvent: {}
+[119.026645] (-) TimerEvent: {}
+[119.127357] (-) TimerEvent: {}
+[119.228080] (-) TimerEvent: {}
+[119.328785] (-) TimerEvent: {}
+[119.429463] (-) TimerEvent: {}
+[119.530175] (-) TimerEvent: {}
+[119.630924] (-) TimerEvent: {}
+[119.731643] (-) TimerEvent: {}
+[119.832311] (-) TimerEvent: {}
+[119.933018] (-) TimerEvent: {}
+[120.033843] (-) TimerEvent: {}
+[120.134645] (-) TimerEvent: {}
+[120.235426] (-) TimerEvent: {}
+[120.336260] (-) TimerEvent: {}
+[120.437057] (-) TimerEvent: {}
+[120.537888] (-) TimerEvent: {}
+[120.638708] (-) TimerEvent: {}
+[120.739586] (-) TimerEvent: {}
+[120.840413] (-) TimerEvent: {}
+[120.941221] (-) TimerEvent: {}
+[121.041990] (-) TimerEvent: {}
+[121.142757] (-) TimerEvent: {}
+[121.243554] (-) TimerEvent: {}
+[121.344352] (-) TimerEvent: {}
+[121.445150] (-) TimerEvent: {}
+[121.545949] (-) TimerEvent: {}
+[121.646749] (-) TimerEvent: {}
+[121.747582] (-) TimerEvent: {}
+[121.848424] (-) TimerEvent: {}
+[121.949257] (-) TimerEvent: {}
+[122.049967] (-) TimerEvent: {}
+[122.150726] (-) TimerEvent: {}
+[122.251514] (-) TimerEvent: {}
+[122.352203] (-) TimerEvent: {}
+[122.452945] (-) TimerEvent: {}
+[122.553632] (-) TimerEvent: {}
+[122.654436] (-) TimerEvent: {}
+[122.755200] (-) TimerEvent: {}
+[122.855994] (-) TimerEvent: {}
+[122.956697] (-) TimerEvent: {}
+[123.057395] (-) TimerEvent: {}
+[123.158112] (-) TimerEvent: {}
+[123.258866] (-) TimerEvent: {}
+[123.359550] (-) TimerEvent: {}
+[123.460224] (-) TimerEvent: {}
+[123.560889] (-) TimerEvent: {}
+[123.661590] (-) TimerEvent: {}
+[123.762297] (-) TimerEvent: {}
+[123.863192] (-) TimerEvent: {}
+[123.964059] (-) TimerEvent: {}
+[124.064741] (-) TimerEvent: {}
+[124.165422] (-) TimerEvent: {}
+[124.266107] (-) TimerEvent: {}
+[124.366788] (-) TimerEvent: {}
+[124.467460] (-) TimerEvent: {}
+[124.568143] (-) TimerEvent: {}
+[124.668872] (-) TimerEvent: {}
+[124.769543] (-) TimerEvent: {}
+[124.870223] (-) TimerEvent: {}
+[124.970902] (-) TimerEvent: {}
+[125.071613] (-) TimerEvent: {}
+[125.172290] (-) TimerEvent: {}
+[125.272972] (-) TimerEvent: {}
+[125.373616] (-) TimerEvent: {}
+[125.474286] (-) TimerEvent: {}
+[125.574966] (-) TimerEvent: {}
+[125.675783] (-) TimerEvent: {}
+[125.776967] (-) TimerEvent: {}
+[125.877815] (-) TimerEvent: {}
+[125.978460] (-) TimerEvent: {}
+[126.079156] (-) TimerEvent: {}
+[126.179939] (-) TimerEvent: {}
+[126.283400] (-) TimerEvent: {}
+[126.384086] (-) TimerEvent: {}
+[126.484918] (-) TimerEvent: {}
+[126.585721] (-) TimerEvent: {}
+[126.686390] (-) TimerEvent: {}
+[126.787063] (-) TimerEvent: {}
+[126.887719] (-) TimerEvent: {}
+[126.988387] (-) TimerEvent: {}
+[127.089039] (-) TimerEvent: {}
+[127.189699] (-) TimerEvent: {}
+[127.290343] (-) TimerEvent: {}
+[127.390990] (-) TimerEvent: {}
+[127.491688] (-) TimerEvent: {}
+[127.592334] (-) TimerEvent: {}
+[127.693022] (-) TimerEvent: {}
+[127.793701] (-) TimerEvent: {}
+[127.894346] (-) TimerEvent: {}
+[127.995028] (-) TimerEvent: {}
+[128.095872] (-) TimerEvent: {}
+[128.196694] (-) TimerEvent: {}
+[128.297475] (-) TimerEvent: {}
+[128.398240] (-) TimerEvent: {}
+[128.499061] (-) TimerEvent: {}
+[128.599885] (-) TimerEvent: {}
+[128.700686] (-) TimerEvent: {}
+[128.801432] (-) TimerEvent: {}
+[128.902130] (-) TimerEvent: {}
+[129.002793] (-) TimerEvent: {}
+[129.103466] (-) TimerEvent: {}
+[129.204112] (-) TimerEvent: {}
+[129.304844] (-) TimerEvent: {}
+[129.405553] (-) TimerEvent: {}
+[129.506282] (-) TimerEvent: {}
+[129.607057] (-) TimerEvent: {}
+[129.707808] (-) TimerEvent: {}
+[129.808451] (-) TimerEvent: {}
+[129.909222] (-) TimerEvent: {}
+[130.009907] (-) TimerEvent: {}
+[130.110580] (-) TimerEvent: {}
+[130.211398] (-) TimerEvent: {}
+[130.312075] (-) TimerEvent: {}
+[130.412800] (-) TimerEvent: {}
+[130.513508] (-) TimerEvent: {}
+[130.614184] (-) TimerEvent: {}
+[130.714951] (-) TimerEvent: {}
+[130.815748] (-) TimerEvent: {}
+[130.916570] (-) TimerEvent: {}
+[131.017327] (-) TimerEvent: {}
+[131.118047] (-) TimerEvent: {}
+[131.218800] (-) TimerEvent: {}
+[131.319547] (-) TimerEvent: {}
+[131.420299] (-) TimerEvent: {}
+[131.521078] (-) TimerEvent: {}
+[131.621830] (-) TimerEvent: {}
+[131.722584] (-) TimerEvent: {}
+[131.823372] (-) TimerEvent: {}
+[131.924101] (-) TimerEvent: {}
+[132.024753] (-) TimerEvent: {}
+[132.125370] (-) TimerEvent: {}
+[132.225981] (-) TimerEvent: {}
+[132.326607] (-) TimerEvent: {}
+[132.427241] (-) TimerEvent: {}
+[132.527860] (-) TimerEvent: {}
+[132.628499] (-) TimerEvent: {}
+[132.729218] (-) TimerEvent: {}
+[132.829880] (-) TimerEvent: {}
+[132.930528] (-) TimerEvent: {}
+[133.031531] (-) TimerEvent: {}
+[133.132158] (-) TimerEvent: {}
+[133.232768] (-) TimerEvent: {}
+[133.333479] (-) TimerEvent: {}
+[133.434097] (-) TimerEvent: {}
+[133.534758] (-) TimerEvent: {}
+[133.635528] (-) TimerEvent: {}
+[133.736144] (-) TimerEvent: {}
+[133.836787] (-) TimerEvent: {}
+[133.937386] (-) TimerEvent: {}
+[134.037993] (-) TimerEvent: {}
+[134.139145] (-) TimerEvent: {}
+[134.239928] (-) TimerEvent: {}
+[134.340541] (-) TimerEvent: {}
+[134.441163] (-) TimerEvent: {}
+[134.541817] (-) TimerEvent: {}
+[134.642420] (-) TimerEvent: {}
+[134.743107] (-) TimerEvent: {}
+[134.843784] (-) TimerEvent: {}
+[134.944414] (-) TimerEvent: {}
+[135.045107] (-) TimerEvent: {}
+[135.145711] (-) TimerEvent: {}
+[135.246338] (-) TimerEvent: {}
+[135.346921] (-) TimerEvent: {}
+[135.447544] (-) TimerEvent: {}
+[135.548186] (-) TimerEvent: {}
+[135.648799] (-) TimerEvent: {}
+[135.749475] (-) TimerEvent: {}
+[135.850093] (-) TimerEvent: {}
+[135.950782] (-) TimerEvent: {}
+[136.051532] (-) TimerEvent: {}
+[136.152124] (-) TimerEvent: {}
+[136.252939] (-) TimerEvent: {}
+[136.353602] (-) TimerEvent: {}
+[136.454207] (-) TimerEvent: {}
+[136.554810] (-) TimerEvent: {}
+[136.655432] (-) TimerEvent: {}
+[136.756300] (-) TimerEvent: {}
+[136.856937] (-) TimerEvent: {}
+[136.957785] (-) TimerEvent: {}
+[137.058451] (-) TimerEvent: {}
+[137.159135] (-) TimerEvent: {}
+[137.259805] (-) TimerEvent: {}
+[137.360456] (-) TimerEvent: {}
+[137.461133] (-) TimerEvent: {}
+[137.561813] (-) TimerEvent: {}
+[137.662427] (-) TimerEvent: {}
+[137.763039] (-) TimerEvent: {}
+[137.863652] (-) TimerEvent: {}
+[137.964279] (-) TimerEvent: {}
+[138.064914] (-) TimerEvent: {}
+[138.165603] (-) TimerEvent: {}
+[138.266245] (-) TimerEvent: {}
+[138.366863] (-) TimerEvent: {}
+[138.467744] (-) TimerEvent: {}
+[138.568346] (-) TimerEvent: {}
+[138.668952] (-) TimerEvent: {}
+[138.769582] (-) TimerEvent: {}
+[138.870209] (-) TimerEvent: {}
+[138.970824] (-) TimerEvent: {}
+[139.071489] (-) TimerEvent: {}
+[139.172091] (-) TimerEvent: {}
+[139.272688] (-) TimerEvent: {}
+[139.373304] (-) TimerEvent: {}
+[139.473908] (-) TimerEvent: {}
+[139.574539] (-) TimerEvent: {}
+[139.675159] (-) TimerEvent: {}
+[139.775831] (-) TimerEvent: {}
+[139.876451] (-) TimerEvent: {}
+[139.977034] (-) TimerEvent: {}
+[140.077622] (-) TimerEvent: {}
+[140.178221] (-) TimerEvent: {}
+[140.278908] (-) TimerEvent: {}
+[140.379529] (-) TimerEvent: {}
+[140.480129] (-) TimerEvent: {}
+[140.580725] (-) TimerEvent: {}
+[140.681358] (-) TimerEvent: {}
+[140.782001] (-) TimerEvent: {}
+[140.882644] (-) TimerEvent: {}
+[140.983493] (-) TimerEvent: {}
+[141.084093] (-) TimerEvent: {}
+[141.184693] (-) TimerEvent: {}
+[141.285309] (-) TimerEvent: {}
+[141.385949] (-) TimerEvent: {}
+[141.486581] (-) TimerEvent: {}
+[141.587195] (-) TimerEvent: {}
+[141.672809] (fast_lio) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable fastlio_mapping\x1b[0m\n'}
+[141.687351] (-) TimerEvent: {}
+[141.787971] (-) TimerEvent: {}
+[141.888574] (-) TimerEvent: {}
+[141.989191] (-) TimerEvent: {}
+[142.089968] (-) TimerEvent: {}
+[142.190617] (-) TimerEvent: {}
+[142.291257] (-) TimerEvent: {}
+[142.391906] (-) TimerEvent: {}
+[142.492600] (-) TimerEvent: {}
+[142.593465] (-) TimerEvent: {}
+[142.694125] (-) TimerEvent: {}
+[142.795177] (-) TimerEvent: {}
+[142.895887] (-) TimerEvent: {}
+[142.996526] (-) TimerEvent: {}
+[143.097187] (-) TimerEvent: {}
+[143.197843] (-) TimerEvent: {}
+[143.298518] (-) TimerEvent: {}
+[143.399170] (-) TimerEvent: {}
+[143.499838] (-) TimerEvent: {}
+[143.600480] (-) TimerEvent: {}
+[143.701142] (-) TimerEvent: {}
+[143.801800] (-) TimerEvent: {}
+[143.902873] (-) TimerEvent: {}
+[144.003543] (-) TimerEvent: {}
+[144.104170] (-) TimerEvent: {}
+[144.204832] (-) TimerEvent: {}
+[144.305469] (-) TimerEvent: {}
+[144.406121] (-) TimerEvent: {}
+[144.506757] (-) TimerEvent: {}
+[144.607380] (-) TimerEvent: {}
+[144.707999] (-) TimerEvent: {}
+[144.808632] (-) TimerEvent: {}
+[144.909271] (-) TimerEvent: {}
+[145.009966] (-) TimerEvent: {}
+[145.087063] (fast_lio) StdoutLine: {'line': b'[100%] Built target fastlio_mapping\n'}
+[145.110110] (-) TimerEvent: {}
+[145.117448] (fast_lio) CommandEnded: {'returncode': 0}
+[145.210334] (-) TimerEvent: {}
+[145.263927] (fast_lio) JobProgress: {'identifier': 'fast_lio', 'progress': 'install'}
+[145.293739] (fast_lio) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio'], 'cwd': '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'unitree'), ('SSH_AGENT_PID', '3198'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/unitree/code/wsy/git/ws_livox/install/livox_ros_driver2/lib:/home/unitree/code/wsy/git/ws_fastlio/install/fast_lio/lib:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_go/lib:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_api/lib:/home/unitree/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/unitree_ros2/cyclonedds_ws/install/camera_models/lib:/usr/local/cuda-11.4/lib64:/usr/local/lib:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp/lib:/home/unitree/cyclonedds_ws/install/cyclonedds/lib:/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/aarch64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/unitree'), ('CONDA_SHLVL', '0'), ('CYCLONEDDS_URI', '/home/unitree/cyclonedds_ws/cyclonedds.xml'), ('OLDPWD', '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/launch'), ('DESKTOP_SESSION', 'ubuntu'), ('JETSON_L4T', '35.3.1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('JETSON_MODEL', 'NVIDIA Orin Nano Developer Kit'), ('MANAGERPID', '3010'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/unitree/code/wsy/git/ws_livox/install:/home/unitree/code/wsy/git/ws_fastlio/install:/home/unitree/unitree_ros2/cyclonedds_ws/install:/home/unitree/cyclonedds_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'unitree'), ('JETSON_MODULE', 'NVIDIA Jetson Orin Nano (8GB ram)'), ('JETSON_SERIAL_NUMBER', ''), ('JOURNAL_STREAM', '7:57174'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/home/unitree/cyclonedds_ws/install/cyclonedds/lib/aarch64-linux-gnu/pkgconfig:/home/unitree/cyclonedds_ws/install/cyclonedds/lib/pkgconfig'), ('JETSON_CODENAME', 'P3768'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'unitree'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/unitree/anaconda3/condabin:/home/unitree/unitree_ros2/cyclonedds_ws/install/global_fusion/bin:/home/unitree/unitree_ros2/cyclonedds_ws/install/camera_models/bin:/usr/local/cuda-11.4/bin:/home/unitree/cyclonedds_ws/install/cyclonedds/bin:/opt/ros/foxy/bin:/home/unitree/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/3233,unix/ubuntu:/tmp/.ICE-unix/3233'), ('INVOCATION_ID', '9446a2c983a448948e0e1e9f000fcb55'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/db43a657_5b17_44f8_b254_2dda9547b326'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('JETSON_SOC', 'tegra23x'), ('GNOME_TERMINAL_SERVICE', ':1.80'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/unitree/code/wsy/git/ws_livox/install/livox_ros_driver2:/home/unitree/code/wsy/git/ws_fastlio/install/fast_lio:/home/unitree/unitree_ros2/cyclonedds_ws/install/go2_cpp_utils:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/unitree/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/unitree_ros2/cyclonedds_ws/install/loop_fusion:/home/unitree/unitree_ros2/cyclonedds_ws/install/global_fusion:/home/unitree/unitree_ros2/cyclonedds_ws/install/camera_models:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/opt/ros/foxy'), ('CONDA_PYTHON_EXE', '/home/unitree/anaconda3/bin/python'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('JETSON_CUDA_ARCH_BIN', '8.7'), ('PWD', '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/build/fast_lio'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/unitree/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/unitree/code/wsy/unitree_sdk2_python:/home/unitree/anaconda3/envs/unitree/lib/python3.8/site-packages:/home/unitree/code/wsy/git/ws_livox/install/livox_ros_driver2/lib/python3.8/site-packages:/home/unitree/code/wsy/git/ws_fastlio/install/fast_lio/lib/python3.8/site-packages:/home/unitree/unitree_ros2/cyclonedds_ws/install/go2_cpp_utils/lib/python3.8/site-packages:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_go/lib/python3.8/site-packages:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_api/lib/python3.8/site-packages:/opt/ros/foxy/lib/python3.8/site-packages'), ('COLCON', '1'), ('VTE_VERSION', '6003'), ('JETSON_JETPACK', '5.1.1'), ('CMAKE_PREFIX_PATH', '/home/unitree/code/wsy/git/ws_livox/install/livox_ros_driver2:/home/unitree/code/wsy/git/ws_fastlio/install/fast_lio:/home/unitree/unitree_ros2/cyclonedds_ws/install/go2_cpp_utils:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_go:/home/unitree/unitree_ros2/cyclonedds_ws/install/unitree_api:/home/unitree/unitree_ros2/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/unitree_ros2/cyclonedds_ws/install/loop_fusion:/home/unitree/unitree_ros2/cyclonedds_ws/install/global_fusion:/home/unitree/unitree_ros2/cyclonedds_ws/install/camera_models:/home/unitree/cyclonedds_ws/install/rmw_cyclonedds_cpp:/home/unitree/cyclonedds_ws/install/cyclonedds:/opt/ros/foxy'), ('JETSON_P_NUMBER', 'p3767-0003')]), 'shell': False}
+[145.310465] (-) TimerEvent: {}
+[145.321326] (fast_lio) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[145.322382] (fast_lio) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[145.323347] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/ament_index/resource_index/rosidl_interfaces/fast_lio\n'}
+[145.349761] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/detail/pose6_d__functions.h\n'}
+[145.373005] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/detail/pose6_d__struct.h\n'}
+[145.396080] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/detail/pose6_d__type_support.h\n'}
+[145.410609] (-) TimerEvent: {}
+[145.418771] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/pose6_d.h\n'}
+[145.441946] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/rosidl_generator_c__visibility_control.h\n'}
+[145.465784] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/environment/library_path.sh\n'}
+[145.491416] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/environment/library_path.dsv\n'}
+[145.510767] (-) TimerEvent: {}
+[145.517582] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_c.h\n'}
+[145.540677] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[145.564537] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_c.so\n'}
+[145.589922] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/detail/pose6_d__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[145.610910] (-) TimerEvent: {}
+[145.613328] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[145.637131] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/libfast_lio__rosidl_typesupport_fastrtps_cpp.so\n'}
+[145.661726] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_c.h\n'}
+[145.686749] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[145.711294] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/detail/pose6_d__builder.hpp\n'}
+[145.711772] (-) TimerEvent: {}
+[145.734955] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/detail/pose6_d__struct.hpp\n'}
+[145.758709] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/detail/pose6_d__traits.hpp\n'}
+[145.782747] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/detail/pose6_d__type_support.hpp\n'}
+[145.806432] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/pose6_d.hpp\n'}
+[145.811899] (-) TimerEvent: {}
+[145.830804] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[145.855325] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/include/fast_lio/msg/detail/pose6_d__rosidl_typesupport_introspection_cpp.hpp\n'}
+[145.880074] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/environment/pythonpath.sh\n'}
+[145.905919] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/environment/pythonpath.dsv\n'}
+[145.912022] (-) TimerEvent: {}
+[145.929880] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/python3.8/site-packages/fast_lio/__init__.py\n'}
+[145.954247] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/python3.8/site-packages/fast_lio/msg/__init__.py\n'}
+[145.977735] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/python3.8/site-packages/fast_lio/msg/_pose6_d.py\n'}
+[146.002136] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/python3.8/site-packages/fast_lio/fast_lio_s__rosidl_typesupport_fastrtps_c.cpython-38-aarch64-linux-gnu.so\n'}
+[146.012177] (-) TimerEvent: {}
+[146.026861] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/python3.8/site-packages/fast_lio/fast_lio_s__rosidl_typesupport_introspection_c.cpython-38-aarch64-linux-gnu.so\n'}
+[146.052582] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/python3.8/site-packages/fast_lio/fast_lio_s__rosidl_typesupport_c.cpython-38-aarch64-linux-gnu.so\n'}
+[146.076230] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/libfast_lio__python.so\n'}
+[146.099818] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/msg/Pose6D.idl\n'}
+[146.112321] (-) TimerEvent: {}
+[146.124558] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/msg/Pose6D.msg\n'}
+[146.149072] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/fast_lio/fastlio_mapping\n'}
+[146.175437] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/config/avia.yaml\n'}
+[146.198732] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/config/horizon.yaml\n'}
+[146.212484] (-) TimerEvent: {}
+[146.222541] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/config/mid360.yaml\n'}
+[146.247901] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/config/mid360_lio.yaml\n'}
+[146.270949] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/config/mid360_pc2.yaml\n'}
+[146.294314] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/config/ouster64.yaml\n'}
+[146.312674] (-) TimerEvent: {}
+[146.317447] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/config/velodyne.yaml\n'}
+[146.342877] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/launch/gdb_debug_example.launch\n'}
+[146.365759] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/launch/lio.launch.py\n'}
+[146.389721] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/launch/mapping.launch.py\n'}
+[146.412854] (-) TimerEvent: {}
+[146.413735] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/launch/mapping_pc2.launch.py\n'}
+[146.437835] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/rviz/fastlio.rviz\n'}
+[146.461751] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/ament_index/resource_index/package_run_dependencies/fast_lio\n'}
+[146.485271] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/ament_index/resource_index/parent_prefix_path/fast_lio\n'}
+[146.508308] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/environment/ament_prefix_path.sh\n'}
+[146.512987] (-) TimerEvent: {}
+[146.531793] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/environment/ament_prefix_path.dsv\n'}
+[146.555814] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/environment/path.sh\n'}
+[146.579238] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/environment/path.dsv\n'}
+[146.604177] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/local_setup.bash\n'}
+[146.613158] (-) TimerEvent: {}
+[146.627636] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/local_setup.sh\n'}
+[146.651640] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/local_setup.zsh\n'}
+[146.675289] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/local_setup.dsv\n'}
+[146.698968] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/package.dsv\n'}
+[146.713321] (-) TimerEvent: {}
+[146.724738] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/ament_index/resource_index/packages/fast_lio\n'}
+[146.749522] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/rosidl_cmake-extras.cmake\n'}
+[146.775227] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[146.800239] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[146.813520] (-) TimerEvent: {}
+[146.823518] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[146.847456] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[146.871470] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[146.895058] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[146.913673] (-) TimerEvent: {}
+[146.919039] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/fast_lioConfig.cmake\n'}
+[146.941944] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/fast_lioConfig-version.cmake\n'}
+[146.965970] (fast_lio) StdoutLine: {'line': b'-- Symlinking: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/package.xml\n'}
+[146.990197] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so\n'}
+[146.991122] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/libfast_lio__rosidl_generator_c.so" to ""\n'}
+[146.991562] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so\n'}
+[146.991863] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_c.so" to ""\n'}
+[146.992297] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so\n'}
+[146.992666] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/libfast_lio__rosidl_typesupport_c.so" to ""\n'}
+[146.993134] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so\n'}
+[146.993583] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/libfast_lio__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[146.993809] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so\n'}
+[146.994445] (fast_lio) StdoutLine: {'line': b'-- Set runtime path of "/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/libfast_lio__rosidl_typesupport_cpp.so" to ""\n'}
+[147.013811] (-) TimerEvent: {}
+[147.063013] (fast_lio) StdoutLine: {'line': b"Compiling '/home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/lib/python3.8/site-packages/fast_lio/__init__.py'...\n"}
+[147.074182] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_generator_cExport.cmake\n'}
+[147.074931] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_generator_cExport-release.cmake\n'}
+[147.075344] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport.cmake\n'}
+[147.075651] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cExport-release.cmake\n'}
+[147.076016] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport.cmake\n'}
+[147.076454] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cExport-release.cmake\n'}
+[147.076914] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_generator_cppExport.cmake\n'}
+[147.077921] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[147.078239] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_introspection_cppExport-release.cmake\n'}
+[147.078547] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport.cmake\n'}
+[147.078703] (fast_lio) StdoutLine: {'line': b'-- Installing: /home/unitree/code/wsy/git/ws_fastlio/src/FAST_LIO/install/fast_lio/share/fast_lio/cmake/fast_lio__rosidl_typesupport_cppExport-release.cmake\n'}
+[147.084230] (fast_lio) CommandEnded: {'returncode': 0}
+[147.113941] (-) TimerEvent: {}
+[147.214834] (-) TimerEvent: {}
+[147.315546] (-) TimerEvent: {}
+[147.418434] (-) TimerEvent: {}
+[147.519254] (-) TimerEvent: {}
+[147.616568] (fast_lio) JobEnded: {'identifier': 'fast_lio', 'rc': 0}
+[147.620399] (-) TimerEvent: {}
+[147.620638] (-) EventReactorShutdown: {}
